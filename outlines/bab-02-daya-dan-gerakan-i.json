@@ -1,0 +1,607 @@
+{
+  "chapter": 2,
+  "slug": "bab-02-daya-dan-gerakan-i",
+  "title": "Daya dan Gerakan I",
+  "subject": "Fizik Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Fizik KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 2: DAYA DAN GERAKAN I",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "2.1",
+      "title": "Gerakan Linear",
+      "subtopics": [
+        {
+          "code": "2.1.1",
+          "title": "Gerakan Linear",
+          "nodes": [
+            "Gerakan linear: pergerakan objek sepanjang satu lintasan yang lurus",
+            "Gerakan linear dihuraikan dari segi jarak, sesaran, laju, halaju dan pecutan",
+            "Objek yang kedudukannya tidak berubah dengan masa dikatakan berada dalam keadaan pegun",
+            "Jarak: panjang lintasan yang dilalui oleh pergerakan suatu objek",
+            "Nilai jarak bergantung pada laluan yang diambil; jarak ialah kuantiti skalar",
+            "Sesaran: jarak terpendek antara kedudukan awal dengan akhir pada satu arah tertentu",
+            "Sesaran sama dengan panjang garis lurus antara kedudukan awal dan akhir; kuantiti vektor",
+            "Contoh teksi Bagan Datoh–Sungkai: lintasan 83.00 km (jarak), 57.22 km ke Timur (sesaran)",
+            "Bacaan meter laju malar menunjukkan halaju seragam; bacaan berubah menunjukkan halaju tidak seragam",
+            "Sesaran bertambah bagi sela masa yang sama → halaju bertambah, objek mengalami pecutan",
+            "Sesaran berkurang bagi sela masa yang sama → halaju berkurang; pecutan pada arah bertentangan",
+            "Arah kanan ditetapkan sebagai arah positif dan arah kiri sebagai arah negatif"
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "title": "Menentukan Jarak, Sesaran, Laju, Halaju dan Pecutan",
+          "nodes": [
+            "Laju = kadar perubahan jarak = jarak yang dilalui ÷ masa diambil; v = d/t",
+            "Halaju = kadar perubahan sesaran = sesaran yang dilalui ÷ masa diambil; v = s/t",
+            "Pecutan = kadar perubahan halaju; a = (v − u)/t dengan u halaju awal, v halaju akhir",
+            "Contoh Radzi (A→B→C, 20 s): jarak 120 m, sesaran 80 m ke kanan, laju 6 m s⁻¹, halaju 4 m s⁻¹",
+            "Contoh Muthu lintasan OAB (15 s): jarak 17 m, sesaran 13 m, laju 1.13 m s⁻¹, halaju 0.87 m s⁻¹",
+            "Contoh kapal terbang: u = 75 m s⁻¹, v = 5 m s⁻¹, t = 20 s → a = −3.5 m s⁻²",
+            "Nyahpecutan ialah keadaan pengurangan halaju gerakan satu objek",
+            "Jangka masa detik arus ulang-alik 50 Hz membuat 50 titik pada pita detik dalam 1 saat",
+            "1 detik = 1/50 s = 0.02 s; 5 detik = 0.10 s; 10 detik = 0.2 s",
+            "Aktiviti 2.1: tinggikan landasan 20 cm; pita detik 100 cm pada troli untuk sesaran, halaju dan pecutan",
+            "Contoh pita detik: s = 18 cm, t = 0.12 s → halaju 150 cm s⁻¹; a = (180 − 60)/0.12 = 1 000 cm s⁻²",
+            "Carta pita detik menunjukkan halaju seragam, pecutan seragam dan halaju berkurang secara seragam",
+            "Photogate dan pemasa elektronik lebih jitu: ketepatan 0.001 s berbanding 0.02 s jangka masa detik",
+            "Aktiviti 2.2: jarak pemisahan photogate s = 40.0–80.0 cm; v = s/Δt dan a = v/t"
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "title": "Menyelesaikan Masalah dengan Persamaan Gerakan Linear",
+          "nodes": [
+            "Lima kuantiti gerakan linear bagi pecutan seragam: u, v, a, s dan t",
+            "Persamaan pertama: v = u + at — halaju akhir",
+            "Persamaan kedua: s = ½(u + v)t — sesaran = halaju purata × masa",
+            "Persamaan ketiga: s = ut + ½at²",
+            "Persamaan keempat: v² = u² + 2as",
+            "Langkah penyelesaian: senaraikan maklumat dengan simbol, tulis rumus, gantikan dan hitung",
+            "Contoh 1: bas dari pegun, a = 2 m s⁻² selama 5 s → v = 10 m s⁻¹",
+            "Contoh 2: kereta lumba u = 40, v = 50 m s⁻¹ dalam 3 s → s = ½(40 + 50)(3) = 135 m",
+            "Contoh 3: atlet dari pegun, s = 40 m dalam 8.0 s → a = 1.25 m s⁻²",
+            "Contoh 4: Maria u = 8 m s⁻¹ berhenti selepas 2 m → a = −16 m s⁻²",
+            "Tanda negatif pecutan menunjukkan pecutan dalam arah bertentangan dengan arah gerakan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.2",
+      "title": "Graf Gerakan Linear",
+      "subtopics": [
+        {
+          "code": "2.2.1",
+          "title": "Tafsiran Graf Gerakan Linear",
+          "nodes": [
+            "Tiga graf gerakan linear: sesaran–masa, halaju–masa dan pecutan–masa",
+            "Graf sesaran–masa garis mendatar: objek pegun",
+            "Graf sesaran–masa garis lurus melalui asalan: objek bergerak dengan halaju seragam",
+            "Graf sesaran–masa dengan kecerunan bertambah: objek bergerak dengan halaju bertambah",
+            "Graf halaju–masa garis mendatar: pecutan sifar, halaju seragam",
+            "Graf halaju–masa kecerunan positif: pecutan seragam; kecerunan negatif: halaju berkurang seragam",
+            "Graf pecutan–masa: a = 0, a seragam dan a bertambah menunjukkan jenis pecutan objek",
+            "Bagi graf sesaran–masa: kecerunan graf = halaju",
+            "Bagi graf halaju–masa: kecerunan graf = pecutan",
+            "Bagi graf halaju–masa: luas di bawah graf = sesaran"
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "title": "Menganalisis Graf Sesaran-Masa",
+          "nodes": [
+            "Bahagian AB: motosikal 100 m ke kanan dalam 5 s → kecerunan 20 m s⁻¹ ke kanan",
+            "Bahagian BC: motosikal berhenti selama 3 s → kecerunan 0, halaju 0 m s⁻¹",
+            "Bahagian CD: berpatah balik ke titik asal dalam 4 s → kecerunan −25 m s⁻¹ (25 m s⁻¹ ke kiri)",
+            "Bahagian DE: pegun di titik asal selama 2 s → halaju 0 m s⁻¹",
+            "Bahagian EF: bergerak ke kiri 50 m dalam 6 s → halaju 8.33 m s⁻¹ ke kiri",
+            "Jumlah jarak yang dilalui = 100 + 100 + 50 = 250 m dengan jumlah masa 20 s",
+            "Laju purata = 250 m ÷ 20 s = 12.5 m s⁻¹",
+            "Jumlah sesaran = 100 + (−100) + (−50) = −50 m",
+            "Halaju purata = −50 m ÷ 20 s = −2.5 m s⁻¹",
+            "Laju purata = jumlah jarak ÷ jumlah masa; halaju purata = jumlah sesaran ÷ jumlah masa",
+            "Kecerunan graf sesaran–masa bagi setiap bahagian menentukan halaju objek pada bahagian itu"
+          ]
+        },
+        {
+          "code": "2.2.3",
+          "title": "Menganalisis Graf Halaju-Masa",
+          "nodes": [
+            "0–50 s: kecerunan 0 → basikal bergerak dengan halaju seragam 10 m s⁻¹",
+            "50–70 s: kecerunan = (15 − 10)/(70 − 50) = 0.25 m s⁻² (pecutan seragam)",
+            "70–100 s: kecerunan = (0 − 15)/(100 − 70) = −0.5 m s⁻², halaju berkurang",
+            "100–120 s: halaju 0 m s⁻¹ — basikal berhenti dan pegun selama 20 saat",
+            "120–150 s: kecerunan = −0.3 m s⁻² — basikal memecut ke arah pergerakan (ke kiri)",
+            "Luas di bawah graf: L1 = 500 m, L2 = 250 m, L3 = 225 m, L4 = 135 m",
+            "Jumlah jarak keseluruhan = 500 + 250 + 225 + 135 = 1 110 m",
+            "Sesaran ke kanan = 500 + 250 + 225 = 975 m; sesaran ke kiri = 135 m",
+            "Jumlah sesaran = 500 + 250 + 225 + (−135) = 840 m ke kanan",
+            "Pecutan = kecerunan graf halaju–masa; sesaran = luas di bawah graf halaju–masa",
+            "Laju purata dan halaju purata daripada kadar perubahan jarak dan sesaran keseluruhan"
+          ]
+        },
+        {
+          "code": "2.2.4",
+          "title": "Menterjemah dan Melakar Graf",
+          "nodes": [
+            "Graf sesaran–masa boleh diterjemahkan kepada graf halaju–masa dan sebaliknya",
+            "Graf halaju–masa boleh diterjemahkan kepada graf pecutan–masa dan sebaliknya",
+            "Contoh 1: v1 = (6 − 0)/(6 − 0) = 1 m s⁻¹; v2 = 0 m s⁻¹; v3 = (10 − 6)/(20 − 12) = 0.5 m s⁻¹",
+            "Graf halaju hasilan: 1 m s⁻¹ (0–6 s), 0 m s⁻¹ (6–12 s), 0.5 m s⁻¹ (12–20 s)",
+            "Encik Kassim: 0–6 s halaju malar 30 m s⁻¹ → sesaran luas A = 180 m, pecutan 0 m s⁻²",
+            "6–10 s: sesaran luas B = ½ × 30 × 4 = 60 m; pecutan = (0 − 30)/(10 − 6) = −7.5 m s⁻²",
+            "Sesaran selepas 10 s = 180 + 60 = 240 m",
+            "Bahagikan graf kepada segi tiga, segi empat tepat dan trapezium untuk mengira luas",
+            "Graf pecutan hasilan menunjukkan a = 0 m s⁻² selama 6 s dan a = −7.5 m s⁻² selepas itu"
+          ]
+        },
+        {
+          "code": "2.2.5",
+          "title": "Menyelesaikan Masalah Melibatkan Graf Gerakan Linear",
+          "nodes": [
+            "Contoh Hasri: pecutan 0–3 s = 6/3 = 2 m s⁻²; 3–6 s = 0; 6–10 s = −6/4 = −1.5 m s⁻²",
+            "Jumlah sesaran Hasri = luas trapezium = ½(3 + 10)(6) = 39 m",
+            "Halaju purata Hasri = 39 m ÷ 10 s = 3.9 m s⁻¹",
+            "Graf halaju kereta 0–10 s: halaju malar 10 m s⁻¹ → sesaran 100 m, pecutan 0 m s⁻²",
+            "10–30 s: sesaran luas B = ½(10 + 16)(20) = 260 m; pecutan = (16 − 10)/20 = 0.3 m s⁻²",
+            "30–50 s: sesaran luas C = ½ × 20 × 16 = 160 m; pecutan = (0 − 16)/20 = −0.8 m s⁻²",
+            "Sesaran selepas 30 s = 100 + 260 = 360 m; sesaran selepas 50 s = 100 + 260 + 160 = 520 m",
+            "Kecerunan graf halaju–masa memberi pecutan bagi setiap sela masa",
+            "Luas di bawah graf halaju–masa dijumlahkan untuk mendapatkan sesaran keseluruhan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.3",
+      "title": "Gerakan Jatuh Bebas",
+      "subtopics": [
+        {
+          "code": "2.3.1",
+          "title": "Gerakan Jatuh Bebas dan Pecutan Graviti",
+          "nodes": [
+            "Gerakan jatuh bebas: pergerakan objek dipengaruhi oleh daya graviti sahaja",
+            "Objek jatuh bebas tidak mengalami tindakan daya lain seperti rintangan udara atau geseran",
+            "Aktiviti 2.5: kertas A4 dan bola pingpong dilepaskan pada masa dan ketinggian yang sama",
+            "Kertas direnyuk menjadi bebola jatuh lebih cepat kerana rintangan udara berkurang",
+            "Dalam vakum, bulu pelepah dan bola logam mencecah lantai pada masa yang sama",
+            "Objek berlainan jisim jatuh dengan pecutan yang sama jika rintangan udara diabaikan",
+            "Pecutan graviti, g ialah pecutan objek jatuh bebas disebabkan daya tarikan graviti",
+            "Nilai purata pecutan graviti Bumi ialah 9.81 m s⁻²; halaju bertambah 9.81 m s⁻¹ setiap saat",
+            "Galileo Galilei (1564–1642) mendapati objek jatuh dengan pecutan sama tanpa rintangan udara",
+            "Aristotle (384–322 S.M) menyimpulkan kadar jatuh bergantung kepada berat, bentuk dan orientasi objek"
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "title": "Menentukan Nilai Pecutan Graviti",
+          "nodes": [
+            "Eksperimen 2.1: menentukan nilai pecutan graviti Bumi menggunakan sistem photogate",
+            "Radas: photogate dan pemasa elektronik, pelepas elektromagnet, bola keluli, bekas tangkap",
+            "Letakkan photogate kedua pada jarak pemisahan h = 30.0 cm dari photogate pertama",
+            "Lepaskan bola keluli; catat masa melalui photogate pertama, t1 dan photogate kedua, t2",
+            "Ulangi langkah untuk h = 40.0, 50.0, 60.0 dan 70.0 cm",
+            "Analisis data: g = 2h/(t2² − t1²); hitungkan nilai purata daripada lima nilai g",
+            "Nilai g di Khatulistiwa ialah 9.78 m s⁻²; nilai g di kutub Bumi ialah 9.83 m s⁻²",
+            "Jarak Khatulistiwa ke pusat Bumi ialah 6 372 km; jarak kutub ke pusat Bumi ialah 6 350 km",
+            "Nilai g lebih kecil di Khatulistiwa kerana jaraknya ke pusat Bumi lebih jauh",
+            "Nilai pecutan graviti yang digunakan dalam penghitungan pada permukaan Bumi ialah 9.81 m s⁻²",
+            "Langkah berjaga-jaga: pastikan bola keluli jatuh melalui kedua-dua photogate ke dalam bekas"
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "title": "Penyelesaian Masalah Objek Jatuh Bebas",
+          "nodes": [
+            "Persamaan gerakan linear bagi jatuh bebas: v = u + gt; s = ut + ½gt²; v² = u² + 2gs",
+            "Andaian arah: pergerakan ke atas sebagai positif (u positif, g negatif); ke bawah sebagai negatif",
+            "Contoh Amirah: u = 10 m s⁻¹ ke atas, v = 0, g = −9.81 m s⁻² → t = 10/9.81 = 1.02 s",
+            "Tinggi maksimum Amirah: s = 10²/(2 × 9.81) = 5.10 m",
+            "Contoh Chan: batu jatuh dari tebing 10 m → −10 = ½(−9.81)t² → t = 1.43 s",
+            "Halaju batu sebelum menyentuh tanah: v = ±14.0 m s⁻¹, diambil v = −14.0 m s⁻¹",
+            "Nilai t = −1.43 s dan v = 14.0 m s⁻¹ tidak diambil kira kerana bertentangan arah",
+            "Persamaan v = u + gt dan s = ut + ½gt² juga boleh digunakan untuk penghitungan",
+            "Semua penghitungan jatuh bebas mengandaikan rintangan udara diabaikan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.4",
+      "title": "Inersia",
+      "subtopics": [
+        {
+          "code": "2.4.1",
+          "title": "Konsep Inersia",
+          "nodes": [
+            "Inersia ialah kecenderungan suatu objek untuk kekal dalam keadaan asalnya",
+            "Keadaan asal: pegun atau bergerak dalam garisan lurus dengan halaju malar",
+            "Konsep inersia dijelaskan dalam Hukum Gerakan Newton Pertama",
+            "Hukum Newton Pertama: objek kekal pegun atau halaju malar jika tiada daya luar bertindak ke atasnya",
+            "Aktiviti 2.6: sentap kadbod nipis di bawah duit syiling secara pantas ke sisi",
+            "Duit syiling tidak bergerak mengikut kadbod kerana inersia mengekalkan keadaan asalnya",
+            "Jika kadbod ditarik perlahan-lahan, syiling akan turut bergerak bersama kadbod",
+            "Roket di angkasa lepas boleh bergerak tanpa daya pemacu enjin — dijelaskan oleh Hukum Newton Pertama"
+          ]
+        },
+        {
+          "code": "2.4.2",
+          "title": "Hubungan antara Inersia dengan Jisim",
+          "nodes": [
+            "Objek berjisim besar seperti bola boling sukar digerakkan dan dihentikan berbanding bola sepak",
+            "Eksperimen 2.2 inferens: inersia suatu objek bergantung kepada jisimnya",
+            "Hipotesis: semakin besar jisim suatu objek, semakin besar inersia objek tersebut",
+            "Pemboleh ubah: dimanipulasikan jisim plastisin, m; bergerak balas tempoh ayunan, T; dimalarkan jarak pengapit-G",
+            "Radas: jam randik, pengapit-G, pembaris dan bilah gergaji; plastisin 20.0 g hingga 60.0 g",
+            "Prosedur: sesarkan bilah gergaji dan lepaskan; catat masa t1 dan t2 bagi 10 ayunan lengkap",
+            "Tempoh ayunan T = t_purata/10 dengan t_purata = (t1 + t2)/2",
+            "Plot graf T melawan m untuk menentukan hubungan tempoh ayunan dengan jisim plastisin",
+            "Ayunan mengufuk beban tidak dipengaruhi daya graviti; T bergantung kepada jisim plastisin sahaja",
+            "Kesimpulan: semakin besar jisim objek, semakin besar inersia objek tersebut",
+            "Neraca inersia digunakan angkasawan untuk mengukur jisim dalam keadaan tanpa daya graviti"
+          ]
+        },
+        {
+          "code": "2.4.3",
+          "title": "Kesan Inersia dalam Kehidupan Harian",
+          "nodes": [
+            "Aktiviti 2.7: bincangkan situasi kehidupan harian inersia — kesan baik atau buruk",
+            "Titisan air hujan terus bergerak meninggalkan permukaan payung apabila payung dihentikan",
+            "Penumpang terhumban ke belakang apabila bas yang pegun bergerak ke hadapan secara tiba-tiba",
+            "Penumpang terhumban ke hadapan apabila bas yang bergerak diberhentikan secara tiba-tiba",
+            "Sos cili terus mengalir keluar apabila botol kaca dihentikan secara tiba-tiba",
+            "Tangki lori minyak berpecah kepada beberapa bahagian mengurangkan impak inersia minyak",
+            "Sistem keledar roller-coaster memastikan penumpang kekal di tempat duduk semasa laju dan arah berubah",
+            "Tali pinggang keledar mengelakkan pemandu dan penumpang terhumban ke hadapan semasa brek mengejut",
+            "Inersia boleh memberi kesan yang baik dan buruk dalam kehidupan harian"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.5",
+      "title": "Momentum",
+      "subtopics": [
+        {
+          "code": "2.5.1",
+          "title": "Momentum",
+          "nodes": [
+            "Momentum ialah kuantiti vektor sesuatu objek; semua objek yang bergerak mempunyai momentum",
+            "Arah momentum bergantung kepada arah halaju objek tersebut",
+            "Momentum, p = mv; m = jisim, v = halaju",
+            "Unit S.I. momentum ialah kg m s⁻¹",
+            "kg m s⁻¹ = (kg m s⁻²) s = N s",
+            "Objek berhalaju tinggi atau berjisim besar mempunyai momentum yang besar",
+            "Aktiviti 2.8: lepaskan guli dari ketinggian berbeza; ukur jarak pergerakan kadbod yang dilanggar",
+            "Guli lebih tinggi (halaju lebih besar) atau berjisim besar menggerakkan kadbod pada jarak lebih jauh",
+            "Jarak pergerakan kadbod mewakili kesukaran menghentikan guli — momentum besar sukar dihentikan",
+            "Contoh: lori 20 000 kg × 22 m s⁻¹ = 440 000 kg m s⁻¹; kereta 2 000 kg × 30 m s⁻¹ = 60 000 kg m s⁻¹",
+            "Lori bergerak dengan halaju kereta (30 m s⁻¹): momentum = 20 000 × 30 = 600 000 kg m s⁻¹"
+          ]
+        },
+        {
+          "code": "2.5.2",
+          "title": "Prinsip Keabadian Momentum dalam Perlanggaran dan Letupan",
+          "nodes": [
+            "Prinsip Keabadian Momentum: jumlah momentum sebelum perlanggaran sama dengan selepas jika tiada daya luar",
+            "Persamaan: m1u1 + m2u2 = m1v1 + m2v2",
+            "Aktiviti 2.11: tolak troli A ke arah troli B pada landasan terpampas geseran; halaju dalam cm per 10 detik",
+            "Bandingkan jumlah momentum sebelum dan selepas perlanggaran bagi kes troli 1+1, 1+2, 2+1 dan 3+1",
+            "Perbezaan sedikit jumlah momentum disebabkan kesan daya luar seperti geseran tidak dipampaskan sepenuhnya",
+            "Ahli bomba tersentak ke belakang kerana air terpancut mempunyai momentum tinggi ke hadapan",
+            "Letupan: objek pegun terlerai kepada dua atau lebih bahagian, cth. pelancaran roket",
+            "Sebelum pelancaran roket momentum sifar; gas panas turun, roket naik → 0 = m1v1 + m2v2",
+            "m1v1 = −m2v2 menunjukkan kedua-dua bahagian bergerak pada arah yang bertentangan",
+            "Aktiviti 2.9 dan 2.10: bincangkan aplikasi momentum dan prinsip keabadian momentum dalam kehidupan harian",
+            "Aktiviti 2.12: bina dan lancarkan roket air; sediakan laporan aplikasi prinsip keabadian momentum"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.6",
+      "title": "Daya",
+      "subtopics": [
+        {
+          "code": "2.6.1",
+          "title": "Daya",
+          "nodes": [
+            "Daya boleh mengubah keadaan gerakan sesuatu objek",
+            "Aktiviti 2.13A: tarik troli dengan 1, 2 dan 3 utas tali kenyal; plot graf a melawan F",
+            "Pecutan berkadar terus dengan daya yang dikenakan apabila jisim objek malar (a ∝ F)",
+            "Aktiviti 2.13B: daya malar dengan 1, 2 dan 3 troli; plot graf a melawan 1/m",
+            "Pecutan berkadar songsang dengan jisim objek apabila daya malar dikenakan (a ∝ 1/m)",
+            "Gabungkan kedua-dua hubungan: a ∝ F/m, maka F ∝ ma; F = kma dengan k ialah pemalar",
+            "Hukum Gerakan Newton Kedua: kadar perubahan momentum berkadar terus dengan daya dan arah tindakan daya",
+            "Dalam unit S.I., 1 N menghasilkan pecutan 1 m s⁻² ke atas jisim 1 kg → 1 N = 1 kg × 1 m s⁻², k = 1",
+            "Maka, F = ma",
+            "Contoh: beban 80 kg ditarik dengan daya 160 N pada permukaan licin → a = 160/80 = 2 m s⁻²",
+            "Contoh: kereta 1 200 kg dari 30 m s⁻¹ berhenti dalam 5 s → a = −6 m s⁻², F = −7 200 N"
+          ]
+        },
+        {
+          "code": "2.6.2",
+          "title": "Menyelesaikan Masalah Melibatkan Rumus F = ma",
+          "nodes": [
+            "Langkah penyelesaian: senaraikan maklumat dengan simbol, tulis rumus, gantikan dan hitung",
+            "Pecutan, a = (v − u)/t dikira dahulu apabila halaju awal dan akhir diberi",
+            "Contoh 1: m = 80 kg, F = 160 N pada permukaan licin → 160 = 80 × a → a = 2 m s⁻²",
+            "Contoh 2: pecutan kereta = (0 − 30)/5 = −6 m s⁻²",
+            "Daya brek: F = ma = 1 200 kg × (−6 m s⁻²) = −7 200 N",
+            "Tanda negatif menunjukkan daya bertindak pada arah bertentangan arah gerakan kereta",
+            "Latihan 2.6: daya F pada jasad 5 kg yang memecut dari 2 m s⁻¹ ke 8 m s⁻¹ dalam 2 s",
+            "Latihan 2.6: daya 80 N selama 7 s ke atas objek pegun sehingga mencapai halaju 35 m s⁻¹"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.7",
+      "title": "Impuls dan Daya Impuls",
+      "subtopics": [
+        {
+          "code": "2.7.1",
+          "title": "Impuls dan Daya Impuls",
+          "nodes": [
+            "Impuls merupakan perubahan momentum",
+            "Impuls, J = mv − mu = Ft; F = daya yang dikenakan, t = masa impak",
+            "Daya impuls ialah kadar perubahan momentum dalam perlanggaran atau hentaman dalam masa singkat",
+            "Daya impuls, F = (mv − mu)/t; mv − mu = perubahan momentum",
+            "Jika perubahan momentum malar, F berkadar songsang dengan masa impak (F ∝ 1/t)",
+            "Masa impak kecil → magnitud daya impuls besar; masa impak besar → daya impuls kecil",
+            "Atlet lompat jauh membengkokkan kakinya semasa mendarat untuk mengurangkan magnitud daya impuls",
+            "Tindakan ikut lajak yang kuat menambah impuls — bola mengalami perubahan momentum besar",
+            "Bahagian hadapan kereta yang mudah remuk memanjangkan masa impak dan mengurangkan daya impuls",
+            "Alu dihentikan oleh lesung yang keras dalam sela masa singkat menghasilkan daya impuls yang besar",
+            "Aktiviti 2.14: cari kesan tindakan ikut lajak dan aplikasi impuls serta daya impuls dalam kenderaan",
+            "Hukum Gerakan Newton Ketiga: setiap daya tindakan ada daya tindak balas sama magnitud, bertentangan arah"
+          ]
+        },
+        {
+          "code": "2.7.2",
+          "title": "Menyelesaikan Masalah Melibatkan Impuls dan Daya Impuls",
+          "nodes": [
+            "Langkah penyelesaian: senaraikan m, u, v dan t; tulis J = mv − mu atau F = (mv − mu)/t",
+            "Contoh 1: m = 0.058 kg, u = 10 m s⁻¹, v = 0 (melekat) → J = 0 − 0.58 = −0.58 N s",
+            "Tanda negatif impuls menunjukkan arah bertentangan dengan halaju plastisin",
+            "Contoh 2: m = 45.93 g = 0.04593 kg, v = 50 m s⁻¹, t = 0.005 s → F = 459.3 N",
+            "Daya impuls bertindak pada arah yang sama dengan halaju bola golf",
+            "Latihan 2.7: kereta 1 500 kg melanggar dinding 15 m s⁻¹ dan melantun 2.6 m s⁻¹, masa impak 0.15 s",
+            "Latihan 2.7: bola 450 g ditendang dengan daya 1 500 N, masa sentuhan 0.008 s",
+            "Impuls dalam N s setara dengan unit momentum kg m s⁻¹"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.8",
+      "title": "Berat",
+      "subtopics": [
+        {
+          "code": "2.8.1",
+          "title": "Berat",
+          "nodes": [
+            "Berat ialah kuantiti vektor yang bertindak ke arah pusat Bumi",
+            "Daya tarikan graviti Bumi yang bertindak ke atas barbel ialah beratnya, W",
+            "Menurut Hukum Gerakan Newton Kedua, F = ma; pecutan barbel ialah pecutan graviti, g → W = mg",
+            "Unit bagi berat: newton (N); unit bagi jisim: kilogram (kg)",
+            "g = W/m; unit bagi kekuatan medan graviti: N kg⁻¹",
+            "Kekuatan medan graviti ialah daya yang bertindak per unit jisim disebabkan tarikan graviti",
+            "Di permukaan Bumi, g = 9.81 N kg⁻¹ — setiap 1 kg jisim mengalami daya graviti 9.81 N",
+            "Kekuatan medan graviti di Bulan ialah 1/6 daripada kekuatan medan graviti Bumi",
+            "Sut angkasawan jisim 81.65 kg: W Bumi = 800.99 N; W Bulan = 133.50 N",
+            "Angkasawan sukar berjalan di Bumi berbanding Bulan kerana beratnya lebih besar di Bumi",
+            "Aktiviti 2.15: reka model kenderaan yang mengaplikasikan Hukum-hukum Gerakan Newton"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Gerakan linear dihuraikan oleh jarak, sesaran, laju, halaju dan pecutan",
+        "Empat persamaan gerakan linear: v = u + at; s = ½(u + v)t; s = ut + ½at²; v² = u² + 2as",
+        "Kecerunan graf sesaran–masa = halaju; kecerunan graf halaju–masa = pecutan; luas bawah graf halaju–masa = sesaran",
+        "Jatuh bebas: objek dipengaruhi daya graviti sahaja; pecutan graviti g = 9.81 m s⁻²",
+        "Inersia ialah kecenderungan objek kekal pegun atau halaju malar (Hukum Gerakan Newton Pertama)",
+        "Inersia berkadar terus dengan jisim: semakin besar jisim, semakin besar inersia",
+        "Momentum p = mv (kg m s⁻¹); prinsip keabadian momentum terpakai dalam perlanggaran dan letupan",
+        "Hukum Gerakan Newton Kedua: F = ma; kadar perubahan momentum berkadar terus dengan daya",
+        "Impuls J = mv − mu = Ft; daya impuls F = (mv − mu)/t berkadar songsang dengan masa impak",
+        "Berat W = mg; kekuatan medan graviti g = 9.81 N kg⁻¹ di permukaan Bumi",
+        "Daya tindakan dan daya tindak balas sama magnitud tetapi bertentangan arah (Hukum Newton Ketiga)"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "v = d/t — laju (m s⁻¹)",
+        "v = s/t — halaju (m s⁻¹)",
+        "a = (v − u)/t — pecutan (m s⁻²)",
+        "v = u + at — halaju akhir v (m s⁻¹), u halaju awal, a pecutan, t masa",
+        "s = ½(u + v)t — sesaran (m)",
+        "s = ut + ½at² — sesaran (m)",
+        "v² = u² + 2as — halaju akhir v dan sesaran s",
+        "g = 9.81 m s⁻² — pecutan graviti (nilai purata Bumi)",
+        "v = u + gt; s = ut + ½gt²; v² = u² + 2gs — jatuh bebas (g negatif ke arah atas)",
+        "g = 2h/(t2² − t1²) — eksperimen photogate (m s⁻²)",
+        "p = mv — momentum (kg m s⁻¹ = N s)",
+        "m1u1 + m2u2 = m1v1 + m2v2 — prinsip keabadian momentum (kg m s⁻¹)",
+        "F = ma — daya (newton, N = kg m s⁻²)",
+        "J = mv − mu = Ft — impuls (N s)",
+        "F = (mv − mu)/t — daya impuls (N)",
+        "W = mg — berat (N); g = W/m (N kg⁻¹)"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 2.1: pita detik tentukan sesaran, halaju dan pecutan troli; landasan tinggi 20 cm",
+        "Aktiviti 2.2: photogate s = 40.0–80.0 cm; v = s/Δt, a = v/t; ketepatan 0.001 s",
+        "Aktiviti 2.3: perisian Tracker menganalisis video bola pingpong sebagai graf gerakan linear",
+        "Eksperimen 2.1: nilai g daripada bola keluli; h = 30.0–70.0 cm; g = 2h/(t2² − t1²); ambil purata",
+        "Eksperimen 2.2: neraca inersia; plastisin 20.0–60.0 g, 10 ayunan; T = t_purata/10; graf T melawan m",
+        "Aktiviti 2.8: guli melanggar kadbod — kesan jisim dan halaju pada kesukaran menghentikan objek",
+        "Aktiviti 2.11: keabadian momentum troli pada landasan terpampas geseran; banding momentum sebelum/selepas",
+        "Aktiviti 2.13: graf a melawan F (jisim malar) dan a melawan 1/m (daya malar) → F = ma",
+        "Amalan: ulang bacaan, ambil purata, pasang radas tepat dan kurangkan kesan geseran"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "g piawai permukaan Bumi = 9.81 m s⁻² = 9.81 N kg⁻¹",
+        "g di Khatulistiwa = 9.78 m s⁻²; g di kutub Bumi = 9.83 m s⁻²",
+        "Khatulistiwa ke pusat Bumi = 6 372 km; kutub ke pusat Bumi = 6 350 km",
+        "Kekuatan medan graviti di Bulan = 1/6 nilai di Bumi",
+        "Jangka masa detik 50 Hz → 1 detik = 0.02 s; pemasa elektronik ketepatan 0.001 s",
+        "Unit momentum: kg m s⁻¹ = N s; 1 N = kg m s⁻²",
+        "Jumlah momentum sebelum = selepas perlanggaran jika tiada daya luar bertindak",
+        "Andaian arah: ke atas dan ke kanan positif; ke bawah dan ke kiri negatif",
+        "Sut angkasawan: jisim 81.65 kg; berat 800.99 N di Bumi, 133.50 N di Bulan"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Gerakan linear — pergerakan objek sepanjang satu lintasan yang lurus",
+        "Jarak — panjang lintasan yang dilalui oleh pergerakan suatu objek",
+        "Sesaran — jarak terpendek antara kedudukan awal dengan akhir pada satu arah tertentu",
+        "Laju — kadar perubahan jarak dengan masa",
+        "Halaju — kadar perubahan sesaran dengan masa; kuantiti vektor",
+        "Pecutan — kadar perubahan halaju dengan masa",
+        "Nyahpecutan — keadaan pengurangan halaju gerakan satu objek",
+        "Jatuh bebas — gerakan objek yang dipengaruhi oleh daya graviti sahaja",
+        "Pecutan graviti — pecutan objek jatuh bebas disebabkan oleh daya tarikan graviti",
+        "Inersia — kecenderungan objek kekal dalam keadaan asalnya, pegun atau halaju malar",
+        "Momentum — kuantiti vektor sesuatu objek; p = mv",
+        "Impuls — perubahan momentum sesuatu objek",
+        "Daya impuls — kadar perubahan momentum dalam perlanggaran atau hentaman masa singkat",
+        "Berat — kuantiti vektor yang bertindak ke arah pusat Bumi; W = mg",
+        "Kekuatan medan graviti — daya per unit jisim disebabkan oleh tarikan graviti",
+        "Prinsip Keabadian Momentum — jumlah momentum sebelum sama dengan selepas jika tiada daya luar"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Kereta memecut dari pegun dengan pecutan 2.0 m s⁻²: hitung halaju selepas 5.0 s dan jarak dalam 5.0 s.",
+        "En. Nizam memperlahankan kereta dari 108 km j⁻¹ kepada 72 km j⁻¹ dalam sesaran 125 m: tentukan pecutan dan masa yang diambil.",
+        "Kereta 1 200 kg pegun digerakkan dengan daya 150 N: tentukan pecutan kereta dan masa untuk mencapai halaju 1.5 m s⁻¹.",
+        "Lakarkan graf halaju-masa: 18 m s⁻¹ selama 15 s, pecut 1.5 m s⁻² selama 5 s, berkurang ke 15 m s⁻¹ dalam 5 s, malar 10 s, berhenti pada t = 50 s.",
+        "Kekuatan medan graviti di Bulan 1/6 Bumi: hitungkan berat batu 2 N (dari Bulan) apabila dibawa ke Bumi.",
+        "Peluru 10 g ditembak keluar senapang 2.0 kg; senapang tersentak dengan halaju 0.5 m s⁻¹: hitungkan halaju peluru.",
+        "Lori 1 000 kg, 5.0 m s⁻¹ melanggar kereta 800 kg, 2.0 m s⁻¹ pada arah sama; lori 3.4 m s⁻¹ selepas: hitung halaju kereta.",
+        "Kereta 1 500 kg melanggar dinding pada 15 m s⁻¹ dan melantun 2.6 m s⁻¹, masa perlanggaran 0.15 s: hitung impuls dan daya impuls."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Gerakan linear: jarak (skalar) berbanding sesaran (vektor); laju vs halaju; pecutan = Δv/Δt",
+          "4 persamaan gerakan linear: v = u + at; s = ½(u + v)t; s = ut + ½at²; v² = u² + 2as",
+          "Graf: kecerunan s–t = halaju; kecerunan v–t = pecutan; luas bawah v–t = sesaran",
+          "Jatuh bebas: daya graviti sahaja; g = 9.81 m s⁻²; halaju bertambah 9.81 m s⁻¹ setiap saat",
+          "Inersia: objek kekal pegun/halaju malar tanpa daya luar (Hukum Newton Pertama)",
+          "Inersia berkadar terus dengan jisim — semakin besar jisim, semakin besar inersia",
+          "Momentum p = mv (kg m s⁻¹); jumlah momentum sebelum = selepas perlanggaran",
+          "Hukum Newton Kedua: F = ma; 1 N mengerjakan pecutan 1 m s⁻² pada jisim 1 kg",
+          "Impuls J = mv − mu = Ft; daya impuls F = Δmv/t ∝ 1/t",
+          "Berat W = mg (N); kekuatan medan graviti g = 9.81 N kg⁻¹ (Bulan: 1/6)"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "v = d/t dan v = s/t (m s⁻¹)",
+          "a = (v − u)/t (m s⁻²)",
+          "v = u + at (m s⁻¹)",
+          "s = ½(u + v)t (m)",
+          "s = ut + ½at² (m)",
+          "v² = u² + 2as",
+          "v = u + gt; s = ut + ½gt²; v² = u² + 2gs",
+          "g = 2h/(t2² − t1²) (m s⁻²)",
+          "p = mv (kg m s⁻¹ = N s)",
+          "m1u1 + m2u2 = m1v1 + m2v2",
+          "F = ma (N = kg m s⁻²)",
+          "J = mv − mu = Ft (N s); F = (mv − mu)/t (N); W = mg (N)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 2.1/2.2: pita detik & photogate — sesaran, halaju, pecutan troli (0.02 s vs 0.001 s)",
+          "Aktiviti 2.3: perisian Tracker — graf s–t, v–t, a–t bola pingpong",
+          "Eksperimen 2.1: jatuh bebas, h = 30.0–70.0 cm; g = 2h/(t2² − t1²); purata 5 nilai",
+          "Eksperimen 2.2: neraca inersia — plastisin 20.0–60.0 g, 10 ayunan; T = t_purata/10; graf T vs m",
+          "Aktiviti 2.8 & 2.11: kesan jisim/halaju pada kadbod; keabadian momentum troli",
+          "Aktiviti 2.13: graf a vs F dan a vs 1/m → F = ma"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "g = 9.81 m s⁻² (Khatulistiwa 9.78; kutub 9.83 m s⁻²)",
+          "g Bulan = 1/6 g Bumi; sut angkasawan 81.65 kg → 800.99 N (Bumi), 133.50 N (Bulan)",
+          "1 detik pita detik = 0.02 s (50 Hz); pemasa elektronik 0.001 s",
+          "1 N = 1 kg × 1 m s⁻²; momentum kg m s⁻¹ = N s",
+          "Jumlah momentum kekal jika tiada daya luar (perlanggaran & letupan)",
+          "Andaian: ke atas/kanan positif; ke bawah/kiri negatif",
+          "Khatulistiwa–pusat Bumi 6 372 km; kutub–pusat 6 350 km"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Gerakan linear — pergerakan sepanjang satu lintasan yang lurus",
+          "Jarak — panjang lintasan yang dilalui objek",
+          "Sesaran — jarak terpendek awal–akhir pada satu arah",
+          "Laju — kadar perubahan jarak dengan masa",
+          "Halaju — kadar perubahan sesaran dengan masa (vektor)",
+          "Pecutan — kadar perubahan halaju dengan masa",
+          "Jatuh bebas — gerakan dipengaruhi daya graviti sahaja",
+          "Inersia — kecenderungan objek kekal pegun atau halaju malar",
+          "Momentum — kuantiti vektor; p = mv",
+          "Impuls — perubahan momentum; J = mv − mu",
+          "Berat — daya graviti ke arah pusat Bumi; W = mg"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Kereta memecut dari pegun, a = 2.0 m s⁻²: hitung halaju selepas 5.0 s dan jarak dalam 5.0 s.",
+          "Dari 108 km j⁻¹ ke 72 km j⁻¹ dalam sesaran 125 m: tentukan pecutan dan masa.",
+          "Kereta 1 200 kg pegun, daya 150 N: pecutan dan masa mencapai 1.5 m s⁻¹?",
+          "Lakarkan graf halaju-masa pergerakan kereta (18 m s⁻¹ → pecutan 1.5 m s⁻² → berhenti pada 50 s).",
+          "Batu 2 N dari Bulan (g = 1/6 Bumi): berapakah beratnya di Bumi?",
+          "Peluru 10 g, senapang 2.0 kg tersentak 0.5 m s⁻¹: hitung halaju peluru.",
+          "Lori 1 000 kg, 5.0 m s⁻¹ langgar kereta 800 kg, 2.0 m s⁻¹; lori 3.4 m s⁻¹ selepas: halaju kereta?",
+          "Kereta 1 500 kg, 15 m s⁻¹ melantun 2.6 m s⁻¹, masa 0.15 s: impuls dan daya impuls?"
+        ]
+      }
+    ]
+  ]
+}

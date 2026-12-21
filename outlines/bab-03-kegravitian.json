@@ -1,0 +1,464 @@
+{
+  "chapter": 3,
+  "slug": "bab-03-kegravitian",
+  "title": "Kegravitian",
+  "subject": "Fizik Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Fizik KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 3: KEGRAVITIAN",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "3.1",
+      "title": "Hukum Kegravitian Semesta Newton",
+      "subtopics": [
+        {
+          "code": "3.1.1",
+          "title": "Hukum Kegravitian Semesta Newton",
+          "nodes": [
+            "Daya graviti dikenali sebagai daya semesta kerana bertindak antara mana-mana dua jasad dalam alam semesta",
+            "Tahun 1667: Isaac Newton memerhatikan epal jatuh tegak ke Bumi dan Bulan mengelilingi Bumi",
+            "Pada tahun 1687, Isaac Newton mengemukakan dua hubungan yang melibatkan daya graviti antara dua jasad",
+            "Daya graviti berkadar terus dengan hasil darab jisim dua jasad, iaitu F ∝ m₁m₂",
+            "Daya graviti berkadar songsang dengan kuasa dua jarak di antara pusat dua jasad, iaitu F ∝ 1/r²",
+            "Hukum Kegravitian Semesta Newton: F berkadar terus dengan m₁m₂ dan berkadar songsang dengan 1/r²",
+            "Rumus Hukum Kegravitian Semesta Newton: F = Gm₁m₂/r²",
+            "F = daya graviti antara dua jasad, unit S.I. ialah newton (N)",
+            "m₁ dan m₂ = jisim jasad pertama dan kedua, unit S.I. ialah kilogram (kg)",
+            "r = jarak di antara pusat jasad pertama dengan pusat jasad kedua, unit S.I. ialah meter (m)",
+            "G = pemalar kegravitian, G = 6.67 × 10⁻¹¹ N m² kg⁻²; nilainya boleh ditentukan melalui eksperimen",
+            "Daya graviti wujud secara berpasangan: dua jasad mengalami daya graviti dengan magnitud yang sama",
+            "Aktiviti 3.1: tiga situasi (budak melompat, molekul udara, orbit Bulan) menunjukkan daya graviti antara dua jasad",
+            "Contoh 1: durian berjisim 2.0 kg dengan Bumi menghasilkan daya graviti F = 19.63 N"
+          ]
+        },
+        {
+          "code": "3.1.2",
+          "title": "Masalah Hukum Kegravitian Semesta Newton",
+          "nodes": [
+            "Aktiviti 3.2: catat jisim m₁ dan m₂ dua jasad pegun di Bumi, hitung F bagi r = 2.0 m dan 4.0 m",
+            "Semakin besar jisim jasad, semakin besar daya graviti antara kedua-dua jasad itu",
+            "Daya graviti berkurang apabila jarak di antara dua jasad bertambah",
+            "Daya graviti antara dua jasad bergantung pada jisim jasad dan jarak antara pusat jasad",
+            "Aktiviti 3.3: bandingkan jisim Bumi, satelit dan Matahari serta jarak Bumi–satelit dan Bumi–Matahari",
+            "Data Aktiviti 3.3: Matahari 1.99 × 10³⁰ kg, Bumi 5.97 × 10²⁴ kg, Bulan 7.35 × 10²² kg",
+            "Satelit buatan dalam Aktiviti 3.3: jisim 1.20 × 10³ kg, jarak 4.22 × 10⁷ m dari pusat Bumi",
+            "Contoh 2: roket mengalami daya graviti 4.98 × 10⁵ N di tapak pelancaran → jisim roket 5.07 × 10⁴ kg",
+            "Dua orang berjisim 50 kg dan 70 kg berdiri sejauh 1 m hanya mengalami daya graviti 2.3 × 10⁻⁷ N",
+            "Daya graviti antara dua jasad berjisim kecil terlalu kecil untuk dirasai oleh pemerhati di Bumi"
+          ]
+        },
+        {
+          "code": "3.1.3",
+          "title": "Hubungan Pecutan Graviti g dengan Pemalar G",
+          "nodes": [
+            "Hukum Gerakan Newton Kedua: daya graviti yang menyebabkan objek jatuh, F = mg",
+            "Hukum Kegravitian Semesta Newton: daya graviti yang menarik objek, F = GMm/r²",
+            "Menyamakan dua persamaan dan membatalkan faktor sepunya, m memberi hubungan antara g dengan G",
+            "Rumus pecutan graviti: g = GM/r², unit S.I. ialah m s⁻²",
+            "M = jisim Bumi, m = jisim objek, r = jarak di antara pusat Bumi dengan pusat objek",
+            "Aktiviti 3.4: lengkapkan Rajah 3.9 untuk menerbitkan rumus g daripada F = mg dan F = GMm/r²",
+            "Nilai pecutan graviti dipengaruhi oleh jisim jasad (M) dan jarak dari pusat jasad (r)",
+            "Aktiviti 3.5: hitung nilai g pada jarak R, 2R, 3R, 4R dan 5R dari pusat Bumi, lengkapkan Jadual 3.2",
+            "Graf g melawan r: bagi r < R, nilai g berkadar terus dengan jarak dari pusat Bumi",
+            "Bagi r > R, nilai g berkadar songsang dengan kuasa dua jarak dari pusat Bumi",
+            "Di permukaan Bumi, ketinggian h = 0 maka r = R dan pecutan graviti, g = GM/R²",
+            "Pada ketinggian h dari permukaan Bumi, r = R + h dan g = GM/(R + h)²",
+            "Contoh 1: pecutan graviti di permukaan Bumi = 9.81 m s⁻² (M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m)",
+            "Contoh 2: satelit pengimejan radar pada ketinggian 480 km mengalami pecutan graviti 8.49 m s⁻²"
+          ]
+        },
+        {
+          "code": "3.1.4",
+          "title": "Kepentingan Mengetahui Nilai Pecutan Graviti",
+          "nodes": [
+            "Rumus g = GM/R² boleh digunakan menghitung pecutan graviti di permukaan planet, Bulan dan Matahari",
+            "Aktiviti 3.6: kumpul jisim M dan jejari R planet-planet Sistem Suria, hitung g dan bandingkan nilai g",
+            "Faktor yang menentukan nilai pecutan graviti sebuah planet ialah jisim dan jejari planet itu",
+            "Magnitud daya graviti ke atas objek di permukaan planet boleh dihitung dengan F = mg",
+            "Pengetahuan mengenai nilai pecutan graviti penting dalam penerokaan angkasa dan kelangsungan kehidupan",
+            "Di Bumi, manusia hidup dalam persekitaran yang mempunyai pecutan graviti 9.81 m s⁻²",
+            "Aktiviti 3.8: kesan graviti rendah dan tinggi pada ketumpatan tulang, saiz peparu, peredaran darah dan tekanan darah",
+            "Angkasawan boleh terdedah kepada keadaan graviti rendah atau graviti tinggi semasa penerokaan angkasa"
+          ]
+        },
+        {
+          "code": "3.1.5",
+          "title": "Daya Memusat dalam Gerakan Satelit dan Planet",
+          "nodes": [
+            "Jasad yang membuat gerakan membulat sentiasa mengalami perubahan arah gerakan walaupun lajunya tetap",
+            "Suatu daya diperlukan untuk mengubah arah gerakan jasad, maka halaju jasad sentiasa berbeza",
+            "Daya memusat: daya yang bertindak ke atas jasad dengan arah yang sentiasa menuju ke pusat bulatan",
+            "Magnitud daya memusat bergantung pada jisim jasad, laju linear gerakan membulat dan jejari bulatan",
+            "Rumus daya memusat: F = mv²/r (F dalam N, m dalam kg, v dalam m s⁻¹, r dalam m)",
+            "Tegangan benang dalam Kit Daya Memusat bertindak sebagai daya memusat ke atas penyumbat getah",
+            "Aktiviti 3.9: jejari r = 50 cm, jumlah jisim pemberat berslot dan penggantung 100 g, kemudian 200 g",
+            "Pastikan klip buaya berada hampir 1 cm dari hujung bawah tiub plastik supaya jejari bulatan tetap",
+            "Apabila benang hampir mengufuk, kesan daya graviti ke atas gerakan membulat boleh diabaikan",
+            "Laju linear merujuk kepada laju jasad pada suatu ketika tertentu semasa membuat gerakan membulat",
+            "Contoh tukul besi: m = 7.2 kg, v = 20 m s⁻¹, r = 1.8 m → daya memusat F = 1 600 N",
+            "Ramalan Isaac Newton: objek dilancarkan dengan laju linear cukup tinggi akan mengorbit mengelilingi Bumi",
+            "Daya graviti ke atas satelit bertindak sebagai daya memusat; satelit mengorbit tanpa dipacu enjin roket",
+            "Daripada F = ma dan F = mv²/r, diperoleh pecutan memusat, a = v²/r",
+            "Contoh satelit kaji cuaca: h = 480 km, v = 7.62 × 10³ m s⁻¹ → pecutan memusat a = 8.48 m s⁻²",
+            "Aktiviti 3.9: tarik hujung bawah benang ke bawah supaya jejari bulatan semakin kecil dan perhatikan tegangan"
+          ]
+        },
+        {
+          "code": "3.1.6",
+          "title": "Jisim Bumi dan Matahari",
+          "nodes": [
+            "Rumus jisim Bumi dan Matahari diterbitkan menggunakan Hukum Kegravitian Semesta Newton dan rumus daya memusat",
+            "Lilitan bagi bulatan dengan jejari r ialah 2πr",
+            "Laju linear Bulan, v = jarak/masa = 2πr/T bagi satu orbit lengkap mengelilingi Bumi",
+            "Daya graviti = daya memusat: GMm/r² = mv²/r, kemudian faktor sepunya, m dibatalkan",
+            "Gantikan v = 2πr/T dan susun semula supaya M menjadi tajuk rumus",
+            "Rumus jisim jasad pusat: M = 4π²r³/GT², unit S.I. ialah kilogram (kg)",
+            "Data untuk menghitung jisim Bumi: jejari orbit Bulan atau satelit dan tempoh peredarannya",
+            "Data untuk menghitung jisim Matahari: jejari orbit planet dan tempoh orbit planet tersebut",
+            "Aktiviti 3.10: lengkapkan Rajah 3.20 dan Rajah 3.21 untuk menentukan rumus jisim Bumi",
+            "Perbincangan: tempoh orbit Bulan T = 2.36 × 10⁶ s dan jejari orbit r = 3.83 × 10⁸ m → hitung jisim Bumi",
+            "Bumi mengorbit Matahari dengan jejari orbit 1.50 × 10¹¹ m dan tempoh satu tahun → hitung jisim Matahari"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.2",
+      "title": "Hukum Kepler",
+      "subtopics": [
+        {
+          "code": "3.2.1",
+          "title": "Tiga Hukum Kepler",
+          "nodes": [
+            "Johannes Kepler ialah ahli astronomi, matematik dan astrologi Jerman yang merumuskan tiga hukum planet",
+            "Kepler bekerja sebagai pembantu kepada Tycho Brahe dan mengkaji data astronomi lebih sepuluh tahun",
+            "Hukum Kepler Pertama: orbit bagi setiap planet adalah elips dengan Matahari di satu daripada fokusnya",
+            "Aktiviti 3.11: melakar bentuk elips dengan pensel, benang 20 cm, dua paku payung dan papan lembut",
+            "Elips mempunyai dua fokus, F₁ dan F₂; paksi major lebih panjang daripada paksi minor",
+            "Kebanyakan orbit planet Sistem Suria hampir bulat kerana paksi major hampir sama panjang dengan paksi minor",
+            "Jejari orbit ialah nilai purata bagi jarak di antara planet dengan Matahari",
+            "Hukum Kepler Kedua: garis menyambungkan planet dengan Matahari mencakupi luas sama dalam selang masa sama",
+            "Masa A ke B sama dengan C ke D bermakna luas kawasan AFB sama dengan luas kawasan CFD",
+            "Jarak AB lebih besar daripada CD, jadi planet bergerak dengan laju linear lebih tinggi dari A ke B",
+            "Hukum Kepler Ketiga: kuasa dua tempoh orbit planet berkadar terus dengan kuasa tiga jejari orbitnya, T² ∝ r³",
+            "Planet dengan jejari orbit lebih besar mengambil masa lebih lama: Bumi 1 tahun, Zuhal 29.5 tahun, Neptun 164.8 tahun"
+          ]
+        },
+        {
+          "code": "3.2.2",
+          "title": "Merumus Hukum Kepler Ketiga",
+          "nodes": [
+            "Hukum Kepler Ketiga boleh dirumus menggunakan Hukum Kegravitian Semesta Newton dan konsep gerakan membulat",
+            "Daya graviti yang bertindak ke atas planet, F = GMm/r²; daya memusat, F = mv²/r",
+            "Daya graviti itu bertindak sebagai daya memusat untuk planet membuat gerakan mengelilingi Matahari",
+            "Menyamakan daya memusat dan daya graviti: mv²/r = GMm/r², maka v² = GM/r",
+            "Laju linear planet, v = jarak dilalui satu orbit/tempoh orbit = 2πr/T",
+            "Gantikan v = 2πr/T: (2πr/T)² = GM/r, maka T² = (4π²/GM) r³",
+            "Oleh sebab GM adalah malar, T² ∝ r³ ialah Hukum Kepler Ketiga",
+            "Pemalar hubungan T² = kr³ ialah k = 4π²/GM",
+            "Sistem Matahari–planet: M merujuk jisim Matahari; sistem Bumi–satelit: M merujuk jisim Bumi",
+            "Rajah 3.29 merumuskan hubungan antara tempoh orbit planet T dengan jejari orbitnya r"
+          ]
+        },
+        {
+          "code": "3.2.3",
+          "title": "Menyelesaikan Masalah Hukum Kepler Ketiga",
+          "nodes": [
+            "Bagi dua planet: T₁²/T₂² = r₁³/r₂³ diperoleh dengan membahagikan dua persamaan T² = (4π²/GM) r³",
+            "Persamaan T₁²/T₂² = r₁³/r₂³ boleh digunakan menghitung tempoh orbit T atau jejari orbit r",
+            "Unit yang sama perlu digunakan untuk kedua-dua tempoh orbit dalam perbandingan",
+            "Maklumat untuk jejari orbit Marikh: jejari orbit Bumi, tempoh orbit Bumi dan tempoh orbit Marikh",
+            "Contoh 1: r₁ = 1.50 × 10¹¹ m, T₁ = 1.00 tahun, T₂ = 1.88 tahun → jejari orbit Marikh r₂ = 2.28 × 10¹¹ m",
+            "Contoh 2: satelit ketinggian 380 km → jejari orbit r₁ = 6.37 × 10⁶ + 3.80 × 10⁵ = 6.75 × 10⁶ m",
+            "Rujukan Contoh 2: jejari orbit Bulan 3.83 × 10⁸ m dan tempoh orbit Bulan 655.2 jam",
+            "Penyelesaian Contoh 2: T₁² = (6.75 × 10⁶)³ × 655.2² ÷ (3.83 × 10⁸)³ → tempoh orbit satelit 1.53 jam",
+            "Rajah 3.31: orbit Bulan digunakan sebagai rujukan untuk menghitung tempoh orbit satelit mengelilingi Bumi",
+            "Latihan Formatif 3.2: tentukan ketinggian satelit dengan tempoh orbit 24 jam (Bulan 27.3 hari, r = 3.83 × 10⁸ m)"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.3",
+      "title": "Satelit Buatan Manusia",
+      "subtopics": [
+        {
+          "code": "3.3.1",
+          "title": "Orbit Satelit",
+          "nodes": [
+            "ISS boleh dilihat dari Bumi kerana bersaiz besar dan mengorbit pada ketinggian 408 km",
+            "Satelit MEASAT sukar dilihat kerana bersaiz kecil dan mengorbit pada ketinggian 35 786 km",
+            "Satelit bergerak dalam orbit pada ketinggian tertentu dengan laju linear satelit yang sesuai",
+            "Daya graviti antara satelit dengan Bumi, F = GMm/r²; daya memusat pada satelit, F = mv²/r",
+            "Daya memusat = daya graviti: mv²/r = GMm/r², maka v² = GM/r",
+            "Laju linear satelit, v = √(GM/r), unit S.I. ialah m s⁻¹",
+            "Oleh sebab GM adalah malar, laju linear satelit hanya bergantung kepada jejari orbitnya",
+            "Pada ketinggian h: jejari orbit r = R + h dan laju linear satelit, v = √(GM/(R + h))",
+            "GPS: h = 20 200 km = 2.02 × 10⁷ m, jejari orbit r = 2.657 × 10⁷ m, laju linear v = 3.87 × 10³ m s⁻¹",
+            "Dalam orbit yang stabil, pecutan memusat satelit adalah sama dengan pecutan graviti",
+            "Jika laju linear kurang daripada nilai sepatutnya, satelit jatuh ke orbit lebih rendah dan memusar mendekati Bumi",
+            "Gerakan laju linear tinggi bertentangan dengan rintangan udara akan menjana haba dan boleh membakar satelit",
+            "Kejuruteraan Astronautik: mekanik orbit, kawalan ketinggian, telekomunikasi, struktur aeroangkasa, roket"
+          ]
+        },
+        {
+          "code": "3.3.2",
+          "title": "Satelit Geopegun dan Bukan Geopegun",
+          "nodes": [
+            "Satelit geopegun berada dalam suatu orbit khas yang dinamakan Orbit Bumi Geopegun",
+            "Bergerak mengelilingi Bumi dalam arah yang sama dengan arah putaran Bumi pada paksinya",
+            "Tempoh orbit satelit geopegun T = 24 jam, iaitu sama dengan tempoh putaran Bumi",
+            "Sentiasa berada di atas kedudukan geografi yang sama di permukaan Bumi",
+            "Satelit bukan geopegun biasanya berada dalam orbit lebih rendah atau lebih tinggi daripada orbit geopegun",
+            "Tempoh orbit satelit bukan geopegun lebih pendek atau lebih panjang daripada 24 jam",
+            "Berada di atas kedudukan geografi yang berubah-ubah di permukaan Bumi",
+            "Contoh geopegun (Rajah 3.37): satelit komunikasi dan MEASAT",
+            "Contoh bukan geopegun (Rajah 3.37): TiungSAT, RazakSAT, Pipit, ISS, pengimejan Bumi, GPS dan kaji cuaca",
+            "Rumus yang digunakan bagi kedua-dua jenis satelit: v = √(GM/r) dan T = √(4π²r³/GM)",
+            "Aktiviti 3.12: kumpul maklumat fungsi dan tempoh hayat satu contoh satelit geopegun dan bukan geopegun",
+            "Aktiviti 3.12: bincangkan mengapakah satelit komunikasi perlu berada dalam orbit geopegun"
+          ]
+        },
+        {
+          "code": "3.3.3",
+          "title": "Halaju Lepas",
+          "nodes": [
+            "Halaju lepas, v ialah halaju minimum yang diperlukan objek di permukaan Bumi untuk mengatasi daya graviti dan terlepas ke angkasa",
+            "Objek pada jarak r dari pusat Bumi mempunyai tenaga keupayaan graviti, U = −GMm/r",
+            "Halaju lepas dicapai apabila tenaga kinetik minimum yang dibekalkan dapat mengatasi tenaga keupayaan graviti",
+            "Tenaga kinetik minimum + tenaga keupayaan = 0, iaitu ½mv² + (−GMm/r) = 0, maka v² = 2GM/r",
+            "Rumus halaju lepas: v = √(2GM/r); bagi objek di permukaan Bumi, v = √(2GM/R)",
+            "Halaju lepas dari Bumi = 1.12 × 10⁴ m s⁻¹ = 11.2 km s⁻¹ (11 200 m s⁻¹ atau 40 300 km j⁻¹)",
+            "Halaju lepas bergantung kepada jisim Bumi, M dan jarak objek, r dari pusat Bumi",
+            "Halaju lepas tidak bergantung kepada jisim objek, m yang dilepaskan ke angkasa lepas",
+            "Molekul dalam atmosfera bergerak dengan laju linear purata 500 m s⁻¹, jauh lebih kecil daripada halaju lepas",
+            "Kapal terbang komersial 250 m s⁻¹ dan jet pejuang sehingga 2 200 m s⁻¹ masih lebih rendah daripada halaju lepas",
+            "Pelancaran roket memerlukan kuantiti bahan api besar dan kuasa rejang yang tinggi untuk mencapai halaju lepas",
+            "Manfaat halaju lepas tinggi: Bumi berupaya mengekalkan lapisan atmosfera di sekelilingnya"
+          ]
+        },
+        {
+          "code": "3.3.4",
+          "title": "Menyelesaikan Masalah Halaju Lepas",
+          "nodes": [
+            "Rumus v = √(2GM/R) juga boleh digunakan menghitung halaju lepas dari jasad lain seperti Bulan dan Matahari",
+            "Aktiviti 3.13: salin dan lengkapkan Jadual 3.4 dengan menghitung nilai halaju lepas tiga planet",
+            "Data Zuhrah: jisim M = 4.87 × 10²⁴ kg, jejari R = 6.05 × 10⁶ m; Marikh: 6.42 × 10²³ kg, 3.40 × 10⁶ m",
+            "Data Musytari: jisim M = 1.90 × 10²⁷ kg dan jejari R = 6.99 × 10⁷ m",
+            "Halaju lepas adalah berbeza antara setiap planet kerana jisim dan jejari planet berbeza",
+            "Halaju lepas Marikh yang kecil menyebabkan atmosfera Marikh 100 kali kurang tumpat daripada Bumi",
+            "Musytari mempunyai halaju lepas begitu tinggi sehingga gas panas di permukaan tidak dapat terlepas",
+            "Contoh: pecutan graviti di Bulan = 1.62 m s⁻² dan di Matahari = 274.0 m s⁻²",
+            "Halaju lepas dari Bulan = 2.37 × 10³ m s⁻¹ dan dari Matahari = 6.18 × 10⁵ m s⁻¹",
+            "Matahari ialah jasad terbesar dalam Sistem Suria dengan pecutan graviti dan halaju lepas tertinggi",
+            "Pengetahuan halaju lepas penting untuk menentukan bagaimana kapal angkasa mendarat dan berlepas selamat"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Daya graviti ialah daya semesta yang wujud secara berpasangan antara mana-mana dua jasad",
+        "Hukum Kegravitian Semesta Newton: F = Gm₁m₂/r² — berkadar terus dengan m₁m₂, songsang dengan r²",
+        "Pemalar kegravitian G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+        "Pecutan graviti g = GM/r²; di permukaan Bumi g = GM/R² = 9.81 m s⁻²",
+        "Daya memusat F = mv²/r bertindak ke arah pusat bulatan; gerakan membulat seragam memerlukan daya",
+        "Daya graviti ke atas satelit bertindak sebagai daya memusat → laju linear satelit v = √(GM/r)",
+        "Hukum Kepler Pertama: orbit planet elips dengan Matahari di satu daripada fokusnya",
+        "Hukum Kepler Kedua: garis planet–Matahari mencakupi luas sama dalam selang masa sama → laju berubah",
+        "Hukum Kepler Ketiga: T² ∝ r³, iaitu T² = (4π²/GM) r³",
+        "Jisim jasad pusat (Bumi atau Matahari) dikira dengan M = 4π²r³/GT²",
+        "Satelit geopegun: T = 24 jam dan kekal di atas kedudukan geografi sama; bukan geopegun: T ≠ 24 jam",
+        "Halaju lepas v = √(2GM/R) = 11.2 km s⁻¹; bergantung kepada M dan r, bukan jisim objek"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "F = Gm₁m₂/r² — daya graviti (N); G = 6.67 × 10⁻¹¹ N m² kg⁻², m dalam kg, r dalam m",
+        "F = mg — daya graviti pada objek di permukaan (N); g dalam m s⁻²",
+        "g = GM/r² — pecutan graviti (m s⁻²); M jisim jasad (kg), r jarak dari pusat (m)",
+        "g = GM/R² — di permukaan; g = GM/(R + h)² — pada ketinggian h (R jejari Bumi, h dalam m)",
+        "F = mv²/r — daya memusat (N); m jisim (kg), v laju linear (m s⁻¹), r jejari bulatan (m)",
+        "a = v²/r — pecutan memusat (m s⁻²)",
+        "v = 2πr/T — laju linear orbit (m s⁻¹); T tempoh orbit (s), r jejari orbit (m)",
+        "v = √(GM/r) — laju linear satelit (m s⁻¹); pada ketinggian h, v = √(GM/(R + h))",
+        "M = 4π²r³/GT² — jisim Bumi atau Matahari (kg)",
+        "T² = (4π²/GM) r³ — Hukum Kepler Ketiga; pemalar k = 4π²/GM, T² = kr³",
+        "T₁²/T₂² = r₁³/r₂³ — perbandingan dua orbit dalam sistem yang sama",
+        "v = √(2GM/r) — halaju lepas (m s⁻¹); di permukaan, v = √(2GM/R)",
+        "U = −GMm/r — tenaga keupayaan graviti (joule, J)",
+        "Simbol: M jisim jasad pusat, m jisim objek, r jejari orbit, R jejari Bumi, h ketinggian, T tempoh orbit"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 3.1 (Hot Seat): bincang tiga situasi — budak melompat, molekul udara, orbit Bulan — bukti daya graviti antara dua jasad",
+        "Aktiviti 3.2: dimanipulasikan jisim m₁, m₂; dimalarkan jarak; ukur F bagi r = 2.0 m dan 4.0 m → semakin besar jisim, semakin besar F",
+        "Aktiviti 3.4: lengkapkan Rajah 3.9 dengan menyamakan F = mg dan F = GMm/r², batalkan m → terbitkan g = GM/r²",
+        "Aktiviti 3.5: kira g pada r = R, 2R, 3R, 4R, 5R, lengkapkan Jadual 3.2, plot graf g melawan r dan tafsirkan bentuknya",
+        "Aktiviti 3.9 (Kit Daya Memusat): jejari r = 50 cm, jisim 100 g → 200 g; putar dengan laju malar; perhatikan tegangan benang dan laju penyumbat getah",
+        "Aktiviti 3.10: lengkapkan Rajah 3.20 dan 3.21 — samakan daya graviti dan daya memusat, gantikan v = 2πr/T → terbitkan M = 4π²r³/GT²",
+        "Aktiviti 3.11: lakar elips dengan benang 20 cm dan dua paku payung (dwifokus) untuk menggambarkan Hukum Kepler Pertama",
+        "Aktiviti 3.13: lengkapkan Jadual 3.4 halaju lepas Zuhrah, Marikh dan Musytari menggunakan v = √(2GM/R); nilai G boleh ditentukan melalui eksperimen"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Pemalar kegravitian, G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+        "Jisim Bumi M = 5.97 × 10²⁴ kg; jejari Bumi R = 6.37 × 10⁶ m",
+        "Pecutan graviti di permukaan Bumi, g = 9.81 m s⁻²",
+        "Jisim Matahari 1.99 × 10³⁰ kg; jarak Bumi–Matahari 1.50 × 10¹¹ m",
+        "Jisim Bulan 7.35 × 10²² kg; jejari orbit Bulan 3.83 × 10⁸ m; tempoh orbit Bulan 2.36 × 10⁶ s (655.2 jam / 27.3 hari)",
+        "Halaju lepas dari Bumi = 11 200 m s⁻¹ = 11.2 km s⁻¹ = 40 300 km j⁻¹",
+        "Ketinggian orbit: ISS 408 km, MEASAT 35 786 km, GPS 20 200 km, satelit kaji cuaca 480 km",
+        "Laju: molekul atmosfera 500 m s⁻¹, kapal terbang komersial 250 m s⁻¹, jet pejuang 2 200 m s⁻¹",
+        "Tempoh orbit planet: Utarid 0.2, Bumi 1.0, Marikh 1.9, Musytari 11.9, Zuhal 29.5, Uranus 84.0, Neptun 164.8 tahun",
+        "Satelit geopegun: T = 24 jam; pecutan graviti Bulan 1.62 m s⁻², Matahari 274.0 m s⁻²"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Daya graviti — daya tarikan antara dua jasad dalam alam semesta; bersifat semesta dan berpasangan",
+        "Pemalar kegravitian, G — pemalar dalam Hukum Kegravitian Semesta Newton, 6.67 × 10⁻¹¹ N m² kg⁻²",
+        "Pecutan graviti, g — pecutan yang dikenakan oleh daya graviti pada sesuatu jasad, g = GM/r²",
+        "Daya memusat — daya yang bertindak ke arah pusat bulatan untuk mengubah arah gerakan jasad",
+        "Gerakan membulat seragam — gerakan dalam bulatan dengan laju seragam; arah gerakan sentiasa berubah",
+        "Laju linear — laju jasad pada suatu ketika tertentu semasa membuat gerakan membulat",
+        "Pecutan memusat — pecutan ke arah pusat bulatan, a = v²/r",
+        "Jejari orbit — jarak jasad daripada pusat jasad yang diorbit; bagi planet, nilai purata jarak ke Matahari",
+        "Orbit elips — lintasan berbentuk bujur dengan dua fokus; Matahari berada di satu fokus elips",
+        "Paksi major dan paksi minor — paksi terpanjang dan paksi terpendek bagi sesuatu elips",
+        "Tempoh orbit, T — masa yang diambil untuk melengkapkan satu orbit penuh mengelilingi jasad pusat",
+        "Satelit geopegun — satelit dengan tempoh orbit 24 jam yang kekal di atas kedudukan geografi sama",
+        "Satelit bukan geopegun — satelit dengan tempoh orbit berbeza daripada 24 jam; kedudukannya berubah-ubah",
+        "Halaju lepas — halaju minimum yang diperlukan objek untuk mengatasi daya graviti dan terlepas ke angkasa",
+        "Tenaga keupayaan graviti, U — tenaga yang dimiliki objek dalam medan graviti, U = −GMm/r",
+        "Orbit Bumi Geopegun — orbit khas bagi satelit geopegun yang mengelilingi Bumi searah putaran Bumi"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Nyatakan Hukum Kegravitian Semesta Newton dan dua faktor yang mempengaruhi magnitud daya graviti antara dua jasad.",
+        "Puing angkasa berjisim 24 kg berada 7.00 × 10⁶ m dari pusat Bumi. Hitung daya graviti antaranya dengan Bumi. [G = 6.67 × 10⁻¹¹, M = 5.97 × 10²⁴ kg]",
+        "Satelit kaji cuaca mengorbit Bumi pada ketinggian 560 km. Hitung pecutan graviti di situ. [G = 6.67 × 10⁻¹¹, M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m]",
+        "Terbitkan satu ungkapan bagi jisim Matahari, M = 4π²r³/GT², menggunakan rumus daya graviti, daya memusat dan laju linear planet.",
+        "Nyatakan tiga Hukum Kepler dan huraikan perubahan laju linear planet apabila ia bergerak dari kedudukan hampir ke jauh daripada Matahari.",
+        "Bumi mengorbit Matahari pada jejari 1.50 × 10¹¹ m dengan tempoh 1 tahun. Zuhal membuat orbit jejari 1.43 × 10¹² m. Berapakah tempoh orbit Zuhal?",
+        "Banding dan bezakan satelit geopegun dan satelit bukan geopegun. Mengapakah satelit komunikasi perlu berada dalam orbit geopegun?",
+        "Kapal angkasa mengorbit Bumi pada ketinggian 1 600 km. Hitung halaju lepasnya. [G = 6.67 × 10⁻¹¹, M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m]"
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Daya graviti = daya semesta; wujud berpasangan dengan magnitud sama",
+          "F = Gm₁m₂/r² — berkadar terus m₁m₂, songsang r²; G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+          "g = GM/r²; di permukaan g = GM/R² = 9.81 m s⁻²; pada ketinggian h, g = GM/(R + h)²",
+          "Daya memusat F = mv²/r; arah ke pusat; gerakan membulat seragam perlukan daya",
+          "Daya graviti satelit = daya memusat → v = √(GM/r); pecutan memusat a = v²/r",
+          "Hukum Kepler Pertama: orbit elips, Matahari di satu fokus",
+          "Hukum Kepler Kedua: luas sama dalam selang masa sama → laju planet berubah",
+          "Hukum Kepler Ketiga: T² ∝ r³, iaitu T² = (4π²/GM) r³; perbandingan T₁²/T₂² = r₁³/r₂³",
+          "Jisim jasad pusat: M = 4π²r³/GT²",
+          "Geopegun: T = 24 jam, kekal atas tempat sama; halaju lepas v = √(2GM/R) = 11.2 km s⁻¹"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "F = Gm₁m₂/r² (N); G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+          "g = GM/r² (m s⁻²); g = GM/(R + h)²",
+          "F = mg (N); F = mv²/r (N); a = v²/r (m s⁻²)",
+          "v = 2πr/T (m s⁻¹)",
+          "v = √(GM/r) (m s⁻¹); v = √(GM/(R + h))",
+          "M = 4π²r³/GT² (kg)",
+          "T² = (4π²/GM) r³; k = 4π²/GM",
+          "T₁²/T₂² = r₁³/r₂³",
+          "v = √(2GM/r); halaju lepas dari permukaan v = √(2GM/R)",
+          "U = −GMm/r (J)",
+          "Simbol: M jisim pusat, m jisim objek, r jejari orbit, R jejari Bumi, h ketinggian, T tempoh (s)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 3.2: ubah jisim m₁, m₂ pada r = 2.0 dan 4.0 m → hitung F; makin besar jisim, makin besar F",
+          "Aktiviti 3.4: samakan F = mg dengan F = GMm/r² → terbit g = GM/r²",
+          "Aktiviti 3.5: kira g pada R, 2R, 3R, 4R, 5R; plot graf g melawan r dan tafsirkan",
+          "Aktiviti 3.9: Kit Daya Memusat, r = 50 cm, jisim 100 g → 200 g; perhatikan tegangan benang",
+          "Aktiviti 3.10: samakan daya graviti dan daya memusat, v = 2πr/T → M = 4π²r³/GT²",
+          "Aktiviti 3.11: lakar elips dengan benang 20 cm dan dua paku payung; Aktiviti 3.13: v = √(2GM/R) bagi tiga planet"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+          "Bumi: M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m, g = 9.81 m s⁻²",
+          "Matahari 1.99 × 10³⁰ kg; jarak Bumi–Matahari 1.50 × 10¹¹ m",
+          "Bulan: M = 7.35 × 10²² kg, jejari orbit 3.83 × 10⁸ m, tempoh 2.36 × 10⁶ s",
+          "Halaju lepas Bumi = 11 200 m s⁻¹ = 11.2 km s⁻¹ = 40 300 km j⁻¹",
+          "Ketinggian: ISS 408 km, MEASAT 35 786 km, GPS 20 200 km",
+          "Laju: molekul udara 500 m s⁻¹, kapal terbang 250 m s⁻¹, jet pejuang 2 200 m s⁻¹",
+          "Tempoh orbit: Bumi 1 tahun, Zuhal 29.5 tahun, Neptun 164.8 tahun; geopegun 24 jam"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Daya graviti — daya tarikan antara dua jasad; daya semesta dan berpasangan",
+          "Pemalar kegravitian, G — pemalar Hukum Kegravitian Semesta Newton, 6.67 × 10⁻¹¹ N m² kg⁻²",
+          "Pecutan graviti, g — pecutan akibat daya graviti, g = GM/r²",
+          "Daya memusat — daya ke arah pusat bulatan yang mengubah arah gerakan jasad",
+          "Gerakan membulat seragam — gerakan bulatan berlaju seragam; arah sentiasa berubah",
+          "Laju linear — laju jasad pada ketika tertentu semasa gerakan membulat",
+          "Jejari orbit — jarak jasad daripada pusat jasad yang diorbit",
+          "Orbit elips — lintasan bujur berdua fokus; Matahari di satu fokus",
+          "Tempoh orbit, T — masa melengkapkan satu orbit penuh",
+          "Satelit geopegun — T = 24 jam, kekal di atas kedudukan geografi sama",
+          "Halaju lepas — halaju minimum untuk mengatasi daya graviti dan terlepas ke angkasa"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Nyatakan Hukum Kegravitian Semesta Newton dan dua faktor yang mempengaruhi magnitud daya graviti.",
+          "Puing angkasa 24 kg berada 7.00 × 10⁶ m dari pusat Bumi. Hitung daya graviti antaranya dengan Bumi.",
+          "Satelit kaji cuaca ketinggian 560 km: hitung pecutan graviti di kedudukan itu. [M = 5.97 × 10²⁴ kg, R = 6.37 × 10⁶ m]",
+          "Terbitkan jisim Matahari, M = 4π²r³/GT², daripada daya graviti, daya memusat dan laju linear planet.",
+          "Nyatakan tiga Hukum Kepler dan huraikan perubahan laju linear planet dalam orbit elipsnya.",
+          "Bumi: r = 1.50 × 10¹¹ m, T = 1 tahun; Zuhal: r = 1.43 × 10¹² m. Hitung tempoh orbit Zuhal.",
+          "Bandingkan satelit geopegun dan bukan geopegun; mengapakah satelit komunikasi perlu orbit geopegun?",
+          "Kapal angkasa mengorbit Bumi pada ketinggian 1 600 km. Hitung halaju lepasnya. [G, M, R diberi]"
+        ]
+      }
+    ]
+  ]
+}

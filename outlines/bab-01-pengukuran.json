@@ -1,0 +1,336 @@
+{
+  "chapter": 1,
+  "slug": "bab-01-pengukuran",
+  "title": "Pengukuran",
+  "subject": "Fizik Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Fizik KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 1: PENGUKURAN",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "1.1",
+      "title": "Kuantiti Fizik",
+      "subtopics": [
+        {
+          "code": "1.1.1",
+          "title": "Pengukuran dan Kuantiti Fizik",
+          "nodes": [
+            "Pengukuran: kaedah menentukan nilai kuantiti fizik",
+            "Kuantiti fizik terdiri daripada kuantiti asas dan kuantiti terbitan",
+            "Hasil pengukuran dinyatakan dalam magnitud bersama unitnya (cth. Panjang = 100 m)",
+            "Unit metrik lazim digunakan (sentimeter, meter); unit imperial jarang (inci, kaki, ela, batu, gelen, psi)",
+            "Tolok tekanan tayar memaparkan unit metrik (kilopascal) dan unit imperial (psi)",
+            "S.I. dipersetujui pada CGPM ke-11, 1960 di Paris; memudahkan sains, sukan, perdagangan dan perubatan",
+            "Mars Climate Orbiter (1999): jurutera guna unit imperial, kumpulan navigasi guna S.I. → kapal angkasa terhempas",
+            "GPS menentukan kedudukan melalui pengukuran masa dan jarak menggunakan satelit; kejituan amat penting",
+            "Hasil pengukuran yang jitu membolehkan keputusan dibuat dengan tepat"
+          ]
+        },
+        {
+          "code": "1.1.2",
+          "title": "Kuantiti Asas dan Kuantiti Terbitan",
+          "nodes": [
+            "Kuantiti asas: kuantiti fizik yang tidak boleh diterbitkan daripada kuantiti fizik lain",
+            "Panjang — simbol l — unit S.I. meter (m)",
+            "Jisim — simbol m — unit S.I. kilogram (kg)",
+            "Masa — simbol t — unit S.I. saat (s)",
+            "Suhu termodinamik — simbol T — unit S.I. kelvin (K)",
+            "Arus elektrik — simbol I — unit S.I. ampere (A)",
+            "Keamatan berluminositi — simbol Iv — unit S.I. candela (cd)",
+            "Kuantiti bahan — simbol n — unit S.I. mol (mol)",
+            "Kuantiti terbitan: kuantiti fizik yang diperihalkan dalam sebutan kuantiti asas",
+            "Contoh kuantiti terbitan: isi padu V = l³; ketumpatan ρ = m/V; halaju v = l/t; cas Q = I × t",
+            "Tujuh kuantiti asas: panjang, jisim, masa, suhu termodinamik, arus elektrik, keamatan berluminositi, kuantiti bahan"
+          ]
+        },
+        {
+          "code": "1.1.3",
+          "title": "Unit Kuantiti Terbitan dalam Sebutan Unit Asas S.I.",
+          "nodes": [
+            "Rumus digunakan untuk memerihalkan kuantiti terbitan dalam sebutan kuantiti asas dan unit asas S.I.",
+            "Luas, A = l² → unit S.I. m²",
+            "Isi padu, V = l³ → unit S.I. m³",
+            "Ketumpatan, ρ = m/V → kg m⁻³",
+            "Halaju, v = l/t → m s⁻¹",
+            "Pecutan, a = v/t → m s⁻²",
+            "Daya, F = m × a → kg m s⁻² = newton (N)",
+            "Tekanan, P = F/A → kg m⁻¹ s⁻² = pascal (Pa)",
+            "Tenaga atau kerja, W = F × l → kg m² s⁻² = joule (J)",
+            "Momentum, p = m × v → kg m s⁻¹",
+            "Cas, Q = I × t → A s = coulomb (C)",
+            "Unit dengan nama khas: newton (N), pascal (Pa), joule (J), coulomb (C)"
+          ]
+        },
+        {
+          "code": "1.1.4",
+          "title": "Kuantiti Skalar dan Kuantiti Vektor",
+          "nodes": [
+            "Kuantiti skalar: kuantiti fizik yang mempunyai magnitud sahaja",
+            "Kuantiti vektor: kuantiti fizik yang mempunyai magnitud dan arah",
+            "Contoh skalar: jarak, masa, luas, isi padu, panjang, laju, kerja, tenaga, suhu, ketumpatan",
+            "Contoh vektor: sesaran, halaju, daya, pecutan, momentum",
+            "Rajah 1.5: lari 50 m → jarak (skalar); lari 50 m ke arah pokok → sesaran (vektor)",
+            "Metrologi: penyelidikan pengukuran dan piawaian; SIRIM menyediakan piawaian pengukuran di Malaysia"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1.2",
+      "title": "Penyiasatan Saintifik",
+      "subtopics": [
+        {
+          "code": "1.2.1",
+          "title": "Tafsiran Bentuk-bentuk Graf",
+          "nodes": [
+            "1. Garis lurus melalui asalan, kecerunan positif: y berkadar terus dengan x",
+            "1. Persamaan y = mx; kecerunan m = Δy/Δx = (y2 − y1)/(x2 − x1)",
+            "2. Garis lurus tidak melalui asalan, kecerunan positif: y bertambah secara linear dengan x",
+            "2. Pintasan paksi-y = c; persamaan y = mx + c",
+            "3. Garis lurus tidak melalui asalan, kecerunan negatif: y berkurang secara linear dengan x",
+            "3. Pintasan paksi-y = c; persamaan y = mx + c",
+            "4. Garis melengkung melalui asalan, kecerunan positif: y bertambah dengan x",
+            "5. Garis melengkung tidak melalui asalan, kecerunan negatif: y berkurang dengan x",
+            "6. Garis melengkung dengan kecerunan negatif yang tidak memintas paksi",
+            "6. Graf y melawan 1/x: garis lurus melalui asalan, kecerunan positif → y berkadar songsang dengan x",
+            "Kecerunan graf: m = Δy/Δx = (y2 − y1)/(x2 − x1)"
+          ]
+        },
+        {
+          "code": "1.2.2",
+          "title": "Menganalisis Graf untuk Rumusan Siasatan",
+          "nodes": [
+            "1. Menyatakan hubungan dua pemboleh ubah: tafsirkan bentuk graf yang diperoleh",
+            "2. Menentukan kuantiti fizik yang diwakili kecerunan graf: m = Δy/Δx = (y2 − y1)/(x2 − x1)",
+            "3. Menentukan luas di bawah graf: kira luas kawasan menggunakan rumus luas bentuk berkaitan",
+            "4. Interpolasi: jika nilai x diberi, tentukan nilai y (dan sebaliknya) daripada graf",
+            "5. Ekstrapolasi: ekstrapolasikan graf untuk meramal nilai x atau y di luar julat data",
+            "Aktiviti 1.3 (spring): graf F melawan x ialah garis lurus melalui asalan → F berkadar terus dengan x",
+            "Kecerunan k = 0.5 N ÷ 0.8 cm = 0.625 N cm⁻¹ = 62.5 N m⁻¹; persamaan F = kx",
+            "Kerja meregang spring 5 cm = luas di bawah graf = ½ × 0.05 m × 3.125 N = 0.078 J",
+            "Nilai F apabila x = 3.5 cm ialah 2.19 N; ramalan x apabila F = 5.0 N ialah 8.0 cm"
+          ]
+        },
+        {
+          "code": "1.2.3",
+          "title": "Penyiasatan Saintifik dan Laporan Eksperimen",
+          "nodes": [
+            "Inferens: tempoh ayunan bandul bergantung kepada panjang tali",
+            "Hipotesis: semakin panjang benang bandul, semakin panjang tempoh ayunannya",
+            "Tujuan: mengkaji hubungan panjang bandul, l dengan tempoh ayunan, T",
+            "Dimanipulasikan: panjang bandul, l",
+            "Bergerak balas: tempoh ayunan bandul, T",
+            "Dimalarkan: jisim ladung bandul",
+            "Radas: kaki retort, jangka sudut, ladung bandul, jam randik, pembaris meter, pengapit-G; bahan: benang 100 cm, dua papan lapis kecil",
+            "Prosedur: l = 20.0 cm; sesarkan ladung dan lepaskan (sudut < 10°); ukur masa 20 ayunan lengkap, t1 dan t2",
+            "Hitungkan t_purata = (t1 + t2)/2; T = t_purata/20; T²",
+            "Ulang langkah untuk l = 30.0, 40.0, 50.0, 60.0, 70.0 cm",
+            "Analisis data: plot graf T melawan l dan T² melawan l",
+            "Kecerunan graf T² melawan l, m = 4π²/g → g = 4π²/m",
+            "Kesimpulan: T² berkadar terus dengan l; tempoh T bertambah apabila l bertambah",
+            "Amalan saintifik: 20 ayunan mengurangkan ralat; ulang pengukuran dan ambil purata; sudut ayunan < 10°"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Pengukuran: kaedah menentukan nilai kuantiti fizik; hasil = magnitud + unit",
+        "7 kuantiti asas: panjang, jisim, masa, suhu termodinamik, arus elektrik, keamatan berluminositi, kuantiti bahan",
+        "7 unit S.I. asas: m, kg, s, K, A, cd, mol",
+        "Kuantiti terbitan diterbitkan daripada kuantiti asas melalui rumus",
+        "Unit terbitan = gabungan unit asas; sebahagian ada nama khas (N, Pa, J, C)",
+        "Kuantiti skalar: magnitud sahaja; kuantiti vektor: magnitud + arah",
+        "Bentuk graf menunjukkan hubungan antara dua kuantiti fizik",
+        "Kecerunan dan luas di bawah graf mewakili kuantiti fizik tertentu",
+        "Interpolasi: nilai dalam julat data; ekstrapolasi: ramalan di luar julat",
+        "Penyiasatan saintifik: inferens → hipotesis → pemboleh ubah → prosedur → data → analisis → kesimpulan",
+        "Eksperimen bandul: T² = 4π²l/g; graf T² melawan l lurus melalui asalan"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "V = l³ — isi padu (m³)",
+        "A = l² — luas (m²)",
+        "ρ = m/V — ketumpatan (kg m⁻³)",
+        "v = l/t — halaju (m s⁻¹)",
+        "a = v/t — pecutan (m s⁻²)",
+        "F = m × a — daya (newton, N)",
+        "P = F/A — tekanan (pascal, Pa)",
+        "W = F × l — tenaga atau kerja (joule, J)",
+        "p = m × v — momentum (kg m s⁻¹)",
+        "Q = I × t — cas (coulomb, C)",
+        "m = Δy/Δx = (y2 − y1)/(x2 − x1) — kecerunan graf",
+        "y = mx + c — persamaan garis lurus",
+        "T = t_purata / 20 — tempoh ayunan bandul",
+        "T² = 4π²l/g — bandul ringkas; g = 4π²/m (m = kecerunan T² lawan l)",
+        "F = kx — daya spring; k = kecerunan graf F melawan x"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Eksperimen 1.1 Bandul ringkas: inferens — tempoh bergantung pada panjang tali",
+        "Pemboleh ubah: dimanipulasikan l; bergerak balas T; dimalarkan jisim ladung",
+        "Radas: kaki retort, jangka sudut, ladung, jam randik, pembaris meter, pengapit-G",
+        "Prosedur: l = 20.0–70.0 cm; sudut < 10°; masa 20 ayunan (t1, t2); T = t_purata/20; T²",
+        "Analisis: plot T melawan l dan T² melawan l; kecerunan m = 4π²/g → g = 4π²/m",
+        "Aktiviti 1.3 Spring: F melawan x; kecerunan k = 0.625 N cm⁻¹ = 62.5 N m⁻¹; F = kx",
+        "Luas di bawah graf F–x = kerja meregang spring (0.078 J untuk x = 5 cm)",
+        "Langkah berjaga-jaga: elak ralat paralaks, ulang bacaan, ambil purata, pastikan ayunan < 10°"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Kuantiti asas = 7; unit S.I. asas: m, kg, s, K, A, cd, mol",
+        "S.I. = Système International d'Unités; dipersetujui CGPM ke-11, 1960, Paris",
+        "Unit imperial: inci, kaki, ela, batu, psi, gelen",
+        "1 N = kg m s⁻²; 1 Pa = kg m⁻¹ s⁻²; 1 J = kg m² s⁻²; 1 C = A s",
+        "g piawai = 9.81 m s⁻²",
+        "Bandul ringkas: T = t / n; sudut ayunan < 10°; 20 ayunan lengkap",
+        "Kecerunan m = Δy/Δx; pintasan paksi-y = c dalam y = mx + c",
+        "Interpolasi dalam julat data; ekstrapolasi luar julat data",
+        "Graf y melawan 1/x: garis lurus melalui asalan → y berkadar songsang dengan x"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Kejituan — darjah kehampiran nilai pengukuran kepada nilai sebenar",
+        "Magnitud — nilai berangka bagi suatu kuantiti fizik",
+        "Kuantiti asas — kuantiti fizik yang tidak boleh diterbitkan daripada kuantiti fizik lain",
+        "Kuantiti terbitan — kuantiti fizik yang diperihalkan dalam sebutan kuantiti asas",
+        "Kuantiti skalar — kuantiti fizik yang mempunyai magnitud sahaja",
+        "Kuantiti vektor — kuantiti fizik yang mempunyai magnitud dan arah",
+        "Kecerunan graf — kadar perubahan y terhadap x; m = Δy/Δx",
+        "Pintasan paksi-y — nilai y apabila x = 0",
+        "Interpolasi — menentukan nilai antara data yang diketahui",
+        "Ekstrapolasi — meramal nilai di luar julat data",
+        "Inferens — kesimpulan awal berdasarkan pemerhatian",
+        "Hipotesis — pernyataan yang boleh diuji tentang hubungan dua pemboleh ubah",
+        "Pemboleh ubah — kuantiti yang boleh diubah atau dimalarkan dalam penyiasatan",
+        "Metrik — sistem unit berdasarkan meter (sentimeter, kilogram)",
+        "Imperial — sistem unit lama British (inci, kaki, ela, batu)"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Nyatakan tujuh kuantiti asas fizik dan unit S.I. yang berkaitan.",
+        "Kuasa, P = (Daya × Panjang) / Masa. Terbitkan unit P dalam sebutan unit asas S.I.",
+        "Graf laju v melawan masa t: tentukan kecerunan, pintasan t = 0 s dan hubungan v dengan t.",
+        "Eksperimen spring: hitungkan T dan T², plot T² melawan m, tentukan kecerunan graf. Bagaimana ayunan spring boleh menjadi alat pengukur masa?",
+        "Lima murid mencatat masa larian 400 m: 58.79, 60.06, 57.68, 59.87, 57.99 s. Hitungkan laju; cadangkan alat dan langkah penambahbaikan.",
+        "Tiga graf p melawan q: tentukan hubungan antara dua kuantiti fizik bagi setiap graf.",
+        "Jam randik mengukur 20 ayunan lengkap bandul ringkas. Tentukan tempoh T dan hitungkan panjang bandul, l = gT²/4π² (g = 10 m s⁻²).",
+        "Hukum Kegravitian F = GMm/r²: nyatakan contoh kuantiti asas, terbitan dan vektor; terbitkan unit G dalam sebutan unit asas S.I."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Pengukuran: kaedah menentukan nilai kuantiti fizik; hasil = magnitud + unit",
+          "Kuantiti asas: 7 — panjang, jisim, masa, suhu termodinamik, arus elektrik, keamatan berluminositi, kuantiti bahan",
+          "Unit S.I. asas: m, kg, s, K, A, cd, mol",
+          "Kuantiti terbitan: gabungan kuantiti asas melalui rumus; unit = gabungan unit asas (N, Pa, J, C)",
+          "Skalar: magnitud sahaja; vektor: magnitud + arah",
+          "Bentuk graf → hubungan dua kuantiti fizik; kecerunan & luas bawah graf → kuantiti fizik",
+          "Interpolasi: dalam julat data; ekstrapolasi: ramalan luar julat",
+          "Penyiasatan saintifik: inferens → hipotesis → pemboleh ubah → prosedur → data → analisis → kesimpulan",
+          "Bandul ringkas: T² = 4π²l/g → kecerunan graf T² melawan l, m = 4π²/g"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "A = l² (m²); V = l³ (m³)",
+          "ρ = m/V (kg m⁻³)",
+          "v = l/t (m s⁻¹); a = v/t (m s⁻²)",
+          "F = m × a (N = kg m s⁻²)",
+          "P = F/A (Pa = kg m⁻¹ s⁻²)",
+          "W = F × l (J = kg m² s⁻²)",
+          "p = m × v (kg m s⁻¹); Q = I × t (C = A s)",
+          "m = Δy/Δx = (y2 − y1)/(x2 − x1)",
+          "y = mx + c; pintasan paksi-y = c",
+          "T = t_purata / 20; T² = 4π²l/g",
+          "F = kx (spring); kerja = luas bawah graf F–x"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Bandul ringkas: ubah l (20–70 cm); ukur masa 20 ayunan lengkap (sudut < 10°); T = t_purata/20",
+          "Plot T melawan l dan T² melawan l; kecerunan m = 4π²/g → g = 4π²/m",
+          "Spring: plot F melawan x; kecerunan k = 62.5 N m⁻¹; F = kx",
+          "Kerja meregang spring = luas di bawah graf F–x",
+          "Amalan: ulang bacaan, ambil purata, elak ralat paralaks, sudut ayunan < 10°"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Kuantiti asas = 7; unit S.I. asas: m, kg, s, K, A, cd, mol",
+          "S.I. dipersetujui CGPM ke-11, 1960, Paris",
+          "Unit imperial: inci, kaki, ela, batu, psi, gelen",
+          "1 N = kg m s⁻²; 1 Pa = kg m⁻¹ s⁻²; 1 J = kg m² s⁻²; 1 C = A s",
+          "g piawai = 9.81 m s⁻²",
+          "Sudut ayunan < 10°; 20 ayunan lengkap; T = t / n",
+          "y melawan 1/x lurus melalui asalan → y berkadar songsang dengan x"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Kejituan — darjah kehampiran nilai pengukuran kepada nilai sebenar",
+          "Magnitud — nilai berangka bagi suatu kuantiti fizik",
+          "Kuantiti asas — tidak boleh diterbitkan daripada kuantiti fizik lain",
+          "Kuantiti terbitan — diperihalkan dalam sebutan kuantiti asas",
+          "Kuantiti skalar — mempunyai magnitud sahaja",
+          "Kuantiti vektor — mempunyai magnitud dan arah",
+          "Kecerunan graf — kadar perubahan y terhadap x; m = Δy/Δx",
+          "Interpolasi — menentukan nilai antara data yang diketahui",
+          "Ekstrapolasi — meramal nilai di luar julat data",
+          "Inferens — kesimpulan awal berdasarkan pemerhatian",
+          "Hipotesis — pernyataan boleh diuji tentang hubungan dua pemboleh ubah"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Nyatakan tujuh kuantiti asas fizik dan unit S.I.nya.",
+          "Kuasa, P = (Daya × Panjang) / Masa. Terbitkan unit P dalam sebutan unit asas S.I.",
+          "Graf laju v melawan masa t: tentukan kecerunan, pintasan t = 0 s dan hubungan v dengan t.",
+          "Eksperimen spring: hitungkan T dan T², plot T² melawan m, tentukan kecerunan. Bagaimanakah ayunan spring boleh menjadi alat pengukur masa?",
+          "Lima murid mencatat masa larian 400 m: 58.79, 60.06, 57.68, 59.87, 57.99 s. Hitungkan laju dan cadangkan penambahbaikan.",
+          "Tiga graf p melawan q: tentukan hubungan antara dua kuantiti fizik.",
+          "Jam randik mengukur 20 ayunan lengkap bandul ringkas. Tentukan T dan hitungkan panjang bandul, l = gT²/4π² (g = 10 m s⁻²).",
+          "F = GMm/r²: nyatakan contoh kuantiti asas, terbitan dan vektor; terbitkan unit G dalam unit asas S.I."
+        ]
+      }
+    ]
+  ]
+}

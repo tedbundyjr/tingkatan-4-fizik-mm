@@ -1,0 +1,603 @@
+{
+  "chapter": 6,
+  "slug": "bab-06-cahaya-dan-optik",
+  "title": "Cahaya dan Optik",
+  "subject": "Fizik Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Fizik KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 6: CAHAYA DAN OPTIK",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "6.1",
+      "title": "Pembiasan Cahaya",
+      "subtopics": [
+        {
+          "code": "6.1.1",
+          "title": "Pembiasan Cahaya",
+          "nodes": [
+            "Pembiasan cahaya: perubahan halaju cahaya apabila merambat melalui medium yang berlainan ketumpatan optik",
+            "Rajah 6.1: pensel kelihatan bengkok di dalam air dan imejnya bengkok di dalam blok kaca",
+            "Cahaya membengkok ke arah garis normal apabila merambat dari medium kurang tumpat ke medium lebih tumpat",
+            "Dari udara ke blok kaca: laju cahaya berkurang, sudut biasan r lebih kecil daripada sudut tuju i",
+            "Dari blok kaca ke udara: laju cahaya bertambah, sinar membengkok menjauhi garis normal",
+            "Dari blok kaca ke udara: sudut biasan r lebih besar daripada sudut tuju i",
+            "Ketumpatan optik tidak sama dengan ketumpatan, iaitu jisim per unit isi padu",
+            "Minyak terapung di atas air tetapi ketumpatan optik minyak lebih tinggi daripada ketumpatan optik air",
+            "Rajah 6.2: sinar tuju memasuki blok kaca, menjadi sinar biasan, dan keluar sebagai sinar muncul"
+          ]
+        },
+        {
+          "code": "6.1.2",
+          "title": "Indeks Biasan",
+          "nodes": [
+            "Indeks biasan, n menentukan darjah pembengkokan alur cahaya apabila cahaya merambat dari vakum ke medium",
+            "Indeks biasan, n = laju cahaya dalam vakum ÷ laju cahaya dalam medium = c/v",
+            "Laju cahaya dalam vakum, c = 3.0 × 10⁸ m s⁻¹",
+            "Apabila ketumpatan optik meningkat, nilai indeks biasan, n akan bertambah",
+            "Nilai n sentiasa lebih atau sama dengan 1",
+            "Nilai n bergantung pada panjang gelombang, λ cahaya yang digunakan",
+            "Perubahan suhu juga boleh mengubah nilai n suatu bahan",
+            "Jadual 6.1: vakum dan udara 1.00; minyak zaitun 1.46; perspeks 1.50",
+            "Jadual 6.1: kaca (crown) 1.52; kaca (flint) 1.66; intan 2.42",
+            "Aktiviti 6.1: kumpul indeks biasan udara, air, minyak masak, ais, kaca dan intan"
+          ]
+        },
+        {
+          "code": "6.1.3",
+          "title": "Hukum Snell",
+          "nodes": [
+            "Hukum Snell bagi perambatan cahaya antara dua medium: n1 sin θ1 = n2 sin θ2",
+            "n2/n1 = sin θ1/sin θ2; n1 indeks biasan medium 1 dan n2 indeks biasan medium 2",
+            "θ1 ialah sudut tuju dalam medium 1; θ2 ialah sudut biasan dalam medium 2",
+            "Apabila medium 1 ialah udara (n1 = 1), indeks biasan n = sin i / sin r",
+            "i ialah sudut tuju dalam udara; r ialah sudut biasan dalam medium 2",
+            "Sinar tuju, sinar biasan dan garis normal bertemu pada satu titik dan berada dalam satah yang sama",
+            "Garis normal ialah garis yang berserenjang dengan permukaan pada titik pertemuan sinar",
+            "Rajah 6.5: dari air (n = 1.33) ke perspeks (n = 1.50), sudut 50° menjadi 42.8°",
+            "Rajah 6.5: dari air ke kaca flint (1.66) 50° → 37.9°; ke intan (2.42) 50° → 24.9°"
+          ]
+        },
+        {
+          "code": "6.1.4",
+          "title": "Eksperimen 6.1: Indeks Biasan Blok Kaca",
+          "nodes": [
+            "Inferens: sudut biasan bergantung pada sudut tuju",
+            "Hipotesis: semakin bertambah sudut tuju i, semakin bertambah sudut biasan r",
+            "Tujuan: menentukan indeks biasan bagi blok kaca",
+            "Pemboleh ubah: dimanipulasikan sudut tuju i; bergerak balas sudut biasan r; dimalarkan indeks biasan blok kaca",
+            "Radas: kotak sinar dengan plat celah tunggal, jangka sudut dan pembaris; bahan: blok kaca",
+            "Lukis lima garis pada sudut tuju i = 20°, 30°, 40°, 50° dan 60° pada kertas putih",
+            "Tujukan sinar cahaya pada i = 20°, lukis sinar muncul PQ; alihkan blok kaca dan lukis sinar biasan OP",
+            "Ukur sudut biasan r bagi setiap sudut tuju i dan rekod dalam Jadual 6.2",
+            "Analisis: plot graf r melawan i dan graf sin i melawan sin r pada kertas graf berlainan",
+            "Kecerunan graf sin i melawan sin r memberikan nilai indeks biasan blok kaca"
+          ]
+        },
+        {
+          "code": "6.1.5",
+          "title": "Dalam Nyata dan Dalam Ketara",
+          "nodes": [
+            "Imej ikan kelihatan lebih dekat dengan permukaan air kerana pembiasan cahaya",
+            "Sinar dari ikan merambat dari air ke udara dan dibiaskan menjauhi garis normal",
+            "Dalam nyata, H: jarak antara objek dengan permukaan bahan yang menghadap pemerhati",
+            "Dalam ketara, h: jarak antara imej objek dengan permukaan bahan yang menghadap pemerhati",
+            "Indeks biasan, n = dalam nyata / dalam ketara = H/h bagi suatu bahan lut sinar",
+            "Aktiviti 6.2: syiling di bawah blok kaca setebal 8.0 cm; lukis sinar OP'Q' dari pusat syiling O",
+            "Panjangkan garis QP dan Q'P' sehingga bertemu di titik X — kedudukan ketara bagi pusat syiling",
+            "Ukur H dan h, kemudian bandingkan nilai H/h dengan indeks biasan blok kaca, n",
+            "Jurulatih melihat imej penyelam lebih dekat dengan permukaan air; penyelam melihat jurulatih lebih jauh"
+          ]
+        },
+        {
+          "code": "6.1.6",
+          "title": "Eksperimen 6.2: Indeks Biasan Air",
+          "nodes": [
+            "Inferens: kedudukan imej dipengaruhi oleh kedudukan objek dan indeks biasan medium berlainan",
+            "Hipotesis: semakin bertambah dalam nyata suatu objek, semakin bertambah dalam ketara",
+            "Tujuan: menentukan indeks biasan air menggunakan kaedah tanpa paralaks",
+            "Pemboleh ubah: dimanipulasikan dalam nyata H; bergerak balas dalam ketara h; dimalarkan indeks biasan air",
+            "Radas: bikar 1 000 ml, pembaris, kaki retort; bahan: gabus, dua pin, pita selofan dan air",
+            "Isi air sehingga kedalaman 6.0 cm; laraskan pin Pi sehingga segaris dengan imej pin Po",
+            "Ukur jarak y antara pin Pi dengan dasar bikar; ulangi dengan H = 7.0, 8.0, 9.0 dan 10.0 cm",
+            "Analisis: dalam ketara h = H − y; plot graf H melawan h dan tentukan kecerunannya",
+            "Kecerunan graf H melawan h ialah indeks biasan air; kaedah tanpa paralaks menentukan imej dengan tepat"
+          ]
+        },
+        {
+          "code": "6.1.7",
+          "title": "Menyelesaikan Masalah Pembiasan Cahaya",
+          "nodes": [
+            "Contoh 1: sinar dari udara ke plastik (n = 1.49) pada sudut tuju 60°",
+            "sin r = sin 60° ÷ 1.49 → r = sin⁻¹(sin 60°/1.49) = 35.54°",
+            "v = c/n = (3.0 × 10⁸) ÷ 1.49 = 2.01 × 10⁸ m s⁻¹ — laju cahaya dalam plastik",
+            "Contoh 2: imej syiling kelihatan pada ketinggian sama dengan kedalaman larutan − (2/7)H",
+            "Dalam ketara h = H − (2/7)H = (5/7)H",
+            "Indeks biasan larutan n = H/h = H ÷ (5H/7) = 7/5 = 1.4",
+            "Latihan 6.1: tangki minyak setinggi 3 m, n = 1.38 — tentukan dalam ketara tangki (h = H/n)",
+            "Latihan 6.1: laju cahaya medium 1 = 3.0 × 10⁸ m s⁻¹, sinar 75° → 55° — tentukan indeks biasan medium 2"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.2",
+      "title": "Pantulan Dalam Penuh",
+      "subtopics": [
+        {
+          "code": "6.2.1",
+          "title": "Fenomena Pantulan Dalam Penuh",
+          "nodes": [
+            "Pantulan dalam penuh hanya berlaku apabila cahaya merambat dari medium berketumpatan optik tinggi ke rendah",
+            "Rajah 6.1: imej pantulan penyu kelihatan pada sempadan air dengan udara",
+            "Aktiviti 6.3: blok kaca semi bulatan, kotak sinar, bekalan kuasa dan jangka sudut",
+            "Laraskan sinar biasan merambat sepanjang sempadan kaca-udara, iaitu sudut biasan r = 90°",
+            "Sudut genting, c ialah sudut tuju apabila sudut biasan dalam medium kurang tumpat sama dengan 90°",
+            "i < c: sinar dibias menjauhi garis normal",
+            "Apabila i < c, sinar pantulan yang lemah juga dapat dikesan",
+            "i = c: sinar biasan merambat sepanjang sempadan permukaan dan sinar pantulan lebih terang",
+            "i > c: tiada sinar biasan; cahaya dipantulkan sepenuhnya ke dalam kaca",
+            "Rajah 6.19: perambatan sinar dari kaca ke udara bagi tiga sudut tuju — i < c, i = c dan i > c",
+            "Perbincangan: tentukan nilai sudut genting kaca daripada bacaan jangka sudut"
+          ]
+        },
+        {
+          "code": "6.2.2",
+          "title": "Sudut Genting dan Indeks Biasan",
+          "nodes": [
+            "Aktiviti 6.4: bincangkan hubung kait antara sudut genting dengan indeks biasan",
+            "Pada sudut genting: θ1 = c, θ2 = 90° dan n2 = 1 (udara)",
+            "n1 sin c = 1 × sin 90°, maka sin c = 1/n1",
+            "Secara umum, hubungan sudut genting dengan indeks biasan: n = 1 / sin c",
+            "sin c = n2/n1 bagi cahaya merambat dari medium 1 ke medium 2 pada sudut genting",
+            "Contoh: indeks biasan intan 2.42 → sin c = 1/2.42 = 0.4132",
+            "c = sin⁻¹ (0.4132) = 24.4° — sudut genting intan bagi sempadan intan dan udara",
+            "Sudut genting suatu medium bergantung pada ketumpatan optik medium itu",
+            "Semakin tinggi indeks biasan medium, semakin kecil sudut genting medium tersebut"
+          ]
+        },
+        {
+          "code": "6.2.3",
+          "title": "Fenomena dan Aplikasi Pantulan Dalam Penuh",
+          "nodes": [
+            "Aktiviti 6.6: botol minuman plastik 1.5 liter, penunjuk laser, besen plastik dan kaki retort",
+            "Sinar laser mengalami pantulan dalam penuh berulang kali sehingga keluar dari hujung aliran air",
+            "Aliran air berfungsi sebagai paip alur cahaya walaupun aliran air itu melengkung",
+            "Aliran minyak: lebih banyak pantulan dalam penuh kerana indeks biasan minyak lebih besar",
+            "Indeks biasan minyak lebih besar → sudut genting minyak lebih kecil daripada sudut genting air",
+            "Pembentukan pelangi melibatkan pembiasan, penyebaran dan pantulan dalam penuh dalam titisan air",
+            "Cahaya matahari memasuki titisan: pembiasan dan penyebaran kepada warna; semua warna dipantulkan dalam penuh",
+            "Sinar yang dipantulkan mengalami pembiasan dan penyebaran sekali lagi apabila keluar ke udara",
+            "Logamaya: imej lopak air samar di jalan raya tidak wujud — akibat pembiasan dan pantulan dalam penuh",
+            "Udara di permukaan jalan lebih panas dan kurang tumpat; cahaya dibias menjauhi normal sehingga i > c",
+            "Periskop berprisma: dua prisma bersudut tegak, sudut tuju 45° > sudut genting prisma 42°; imej tegak dan sama saiz",
+            "Gentian optik: teras indeks biasan tinggi dibalut penyalut indeks biasan rendah",
+            "Isyarat cahaya dipantulkan dalam penuh berturut-turut di dalam teras → penghantaran pantas bebas gangguan elektrik",
+            "Pemantul mata jalan: sinar lampu kereta dipantulkan dalam penuh pada permukaan belakang pemantul"
+          ]
+        },
+        {
+          "code": "6.2.4",
+          "title": "Menyelesaikan Masalah Pantulan Dalam Penuh",
+          "nodes": [
+            "Contoh 1: sinar dari udara ke prisma yang mempunyai indeks biasan 1.49",
+            "sin c = 1/1.49; c = sin⁻¹ (0.6711) = 42.2° — sudut genting prisma",
+            "Sudut tuju 45° lebih besar daripada sudut genting 42.2° di sempadan AB dan AC",
+            "Pantulan dalam penuh berlaku dan sinar cahaya keluar dari sempadan BC secara normal",
+            "Contoh 2: gentian optik n = 1.51, sinar masuk dari udara pada sudut 45°",
+            "Di titik Q pembiasan mendekati normal; di R, T, U pantulan dalam penuh; di S menjauhi normal",
+            "1 × sin 45° = 1.51 sin x → sin x = 0.468 → x = sin⁻¹ (0.468) = 27.9°",
+            "Ketulenan bahan gentian optik tinggi memastikan sudut genting konsisten di sepanjang gentian"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.3",
+      "title": "Pembentukan Imej oleh Kanta",
+      "subtopics": [
+        {
+          "code": "6.3.1",
+          "title": "Kanta Cembung dan Kanta Cekung",
+          "nodes": [
+            "Kanta: bahan lut sinar seperti kaca, perspeks atau plastik dengan dua permukaan, sekurang-kurangnya satu melengkung",
+            "Dua jenis utama kanta: kanta cembung dan kanta cekung",
+            "Aktiviti 6.7: tiga alur cahaya selari melalui kanta cembung menumpu pada satu titik fokus, F",
+            "Kanta cembung dikenali sebagai kanta penumpu",
+            "Alur cahaya selari melalui kanta cekung kelihatan seolah-olah mencapah dari satu titik fokus, F",
+            "Kanta cekung dikenali sebagai kanta pencapah",
+            "Titik fokus kanta cembung nyata kerana sinar biasan menumpu di situ; f positif",
+            "Titik fokus kanta cekung maya kerana sinar biasan seolah-olah mencapah dari situ; f negatif",
+            "Pusat optik, O: titik di pusat kanta; sinar yang melaluinya tidak dibiaskan",
+            "Paksi utama: garis lurus melalui pusat optik bersambung dengan pusat kelengkungan dua permukaan",
+            "Paksi kanta: garis lurus melalui pusat optik dan berserenjang dengan paksi utama",
+            "Titik fokus, F: titik pada paksi utama tempat sinar selari menumpu atau seolah-olah mencapah",
+            "Jarak objek, u dan jarak imej, v diukur dari pusat optik; panjang fokus f: jarak F dengan O"
+          ]
+        },
+        {
+          "code": "6.3.2",
+          "title": "Panjang Fokus bagi Kanta Cembung",
+          "nodes": [
+            "Kanta cembung dengan ketebalan yang berlainan mempunyai panjang fokus yang berlainan",
+            "Aktiviti 6.8: anggar panjang fokus kanta cembung menggunakan objek jauh (tingkap bilik makmal)",
+            "Radas: kanta cembung, pembaris meter, pemegang kanta dan skrin putih",
+            "Halakkan kanta cembung ke tingkap; laraskan skrin sehingga imej yang tajam terbentuk",
+            "Ukur jarak pusat optik kanta cembung dengan skrin sebagai panjang fokus kanta",
+            "Kanta cekung membentuk imej maya yang tidak dapat ditangkap pada skrin",
+            "Oleh itu aktiviti ini tidak sesuai untuk menganggar panjang fokus kanta cekung"
+          ]
+        },
+        {
+          "code": "6.3.3",
+          "title": "Kedudukan Imej dan Ciri-ciri Imej",
+          "nodes": [
+            "Tiga sinar utama menentukan kedudukan dan ciri imej: melalui pusat optik, selari paksi utama, melalui titik fokus",
+            "Sinar yang menuju pusat optik merambat lurus melaluinya tanpa dibiaskan (kedua-dua jenis kanta)",
+            "Kanta cembung: sinar selari paksi utama terbias dan melalui titik fokus, F",
+            "Kanta cembung: sinar yang melalui F terbias selari dengan paksi utama",
+            "Kanta cekung: sinar selari paksi utama terbias seolah-olah dari titik fokus, F",
+            "Kanta cekung: sinar yang menuju F terbias selari dengan paksi utama",
+            "Aktiviti 6.9: kanta cembung f = 10 cm (u = 30, 20, 15, 8 cm) dan kanta cekung f = –10 cm",
+            "Objek di infiniti: imej di F, v = f — nyata, songsang, diperkecil",
+            "Objek lebih jauh daripada 2F (u > 2f): imej antara F dengan 2f — nyata, songsang, diperkecil",
+            "Objek pada 2F (u = 2f): imej di 2F, v = 2f — nyata, songsang, sama saiz dengan objek",
+            "Objek antara F dengan 2F (f < u < 2f): imej lebih jauh daripada 2f — nyata, songsang, diperbesar",
+            "Objek pada F (u = f): imej di infiniti — maya, tegak, diperbesar",
+            "Objek antara F dengan pusat optik (u < f): v > u — maya, tegak, diperbesar",
+            "Kanta cekung semua kedudukan objek: imej antara pusat optik dengan F, v < f — maya, tegak, diperkecil"
+          ]
+        },
+        {
+          "code": "6.3.4",
+          "title": "Pembesaran Linear",
+          "nodes": [
+            "Pembesaran linear, m ialah nisbah ketinggian imej kepada ketinggian objek",
+            "Pembesaran linear, m = ketinggian imej, hi / ketinggian objek, ho",
+            "Pembesaran linear, m = jarak imej, v / jarak objek, u",
+            "m = hi/ho = v/u; hi ketinggian imej, ho ketinggian objek, v jarak imej, u jarak objek",
+            "Pembesaran linear, m tidak mempunyai unit",
+            "m < 1 imej diperkecil; m = 1 imej sama saiz dengan objek; m > 1 imej diperbesar",
+            "Saiz imej yang dibentuk oleh suatu kanta bergantung pada kedudukan objek dari pusat kanta",
+            "Kanta pembesar: objek pada jarak kurang daripada panjang fokus → imej yang diperbesar"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.4",
+      "title": "Formula Kanta Nipis",
+      "subtopics": [
+        {
+          "code": "6.4.1",
+          "title": "Formula Kanta Nipis",
+          "nodes": [
+            "Formula kanta nipis: 1/f = 1/u + 1/v",
+            "f panjang fokus, u jarak objek dan v jarak imej bagi suatu kanta",
+            "Eksperimen 6.3: mengkaji hubungan antara jarak objek, u dengan jarak imej, v bagi kanta cembung",
+            "Hipotesis: semakin bertambah jarak objek, semakin berkurang jarak imej",
+            "Pemboleh ubah: dimanipulasikan u; bergerak balas v; dimalarkan panjang fokus, f",
+            "Radas: kanta cembung f = 10.0 cm, mentol 6 V, kadbod lubang segi tiga, skrin putih, pembaris meter",
+            "Mulakan dengan u = 15.0 cm; laraskan skrin sehingga imej tajam dan ukur jarak imej, v",
+            "Ulang dengan u = 20.0, 25.0, 30.0 dan 35.0 cm dan lengkangkan Jadual 6.9",
+            "Analisis: plot graf 1/v melawan 1/u, tentukan kecerunan dan pintasan paksi",
+            "Daripada graf dan formula kanta tentukan panjang fokus; eksperimen lebih sesuai dalam makmal gelap"
+          ]
+        },
+        {
+          "code": "6.4.2",
+          "title": "Menyelesaikan Masalah Formula Kanta Nipis",
+          "nodes": [
+            "Peraturan tanda: f positif bagi kanta penumpu (cembung), negatif bagi kanta pencapah (cekung)",
+            "v positif: imej nyata dan terletak di sebelah kanta bertentangan dengan objek",
+            "v negatif: imej maya dan terletak di sebelah kanta yang sama dengan objek",
+            "Contoh 1: kanta cembung f = +12 cm, u = +18 cm → 1/v = 1/12 − 1/18, v = +36 cm",
+            "m = v/u = 36/18 = 2 — imej nyata, songsang dan diperbesar 2 kali",
+            "Contoh 1(b): u = +4 cm → v = –6 cm dan m = 6/4 = 1.5",
+            "Imej maya, tegak, diperbesar 1.5 kali, 6 cm dari kanta pada sebelah sama dengan objek",
+            "Contoh 2: kanta cekung f = –30 cm, u = +60 cm → v = –20 cm",
+            "m = hi/ho = v/u: hi/9 = 20/60 → hi = 3 cm; imej maya, tegak, diperkecil 20 cm dari kanta",
+            "Contoh 3: cengkerik bergerak dari u1 = 18 cm ke u2 = 24 cm, f = +12 cm → v1 = +36 cm, v2 = +24 cm",
+            "Laju imej cengkerik = (36 − 24) ÷ 6 s = 2 cm s⁻¹"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.5",
+      "title": "Peralatan Optik",
+      "subtopics": [
+        {
+          "code": "6.5.1",
+          "title": "Penggunaan Kanta dalam Peralatan Optik",
+          "nodes": [
+            "Aktiviti 6.11: kaji kegunaan dan fungsi kanta pembesar, mikroskop majmuk dan teleskop",
+            "Ahli gemologi menggunakan kanta pembesar untuk mengenal pasti dan menilai batu permata",
+            "Ahli oftalmologi menggunakan kanta pembesar untuk memeriksa mata",
+            "Ahli mikrobiologi menggunakan mikroskop untuk melihat mikroorganisma",
+            "Ahli geologi menggunakan mikroskop untuk melihat spesimen batuan dan mineral",
+            "Ahli astronomi menggunakan teleskop untuk mengkaji gerakan jasad-jasad samawi",
+            "1609: Galileo Galilei mencipta teleskop untuk melihat empat Bulan yang mengelilingi Musytari",
+            "Pertengahan abad ke-17: Leeuwenhoek mencipta mikroskop kanta dengan pembesaran linear 300 kali",
+            "Aktiviti 6.12: setiap kumpulan memerhati objek melalui kanta pembesar, mikroskop dan teleskop"
+          ]
+        },
+        {
+          "code": "6.5.2",
+          "title": "Mikroskop Majmuk dan Teleskop",
+          "nodes": [
+            "Mikroskop majmuk: dua kanta cembung — kanta objek (fo) dan kanta mata (fm) berpanjang fokus pendek",
+            "Panjang fokus kanta objek kurang daripada panjang fokus kanta mata (fo < fm)",
+            "Jarak antara kanta objek dengan kanta mata lebih besar daripada fo + fm",
+            "Jarak objek berada di antara fo dengan 2fo",
+            "Kanta objek membentuk imej pertama, I1: nyata, songsang dan diperbesar",
+            "Imej I1 menjadi objek bagi kanta mata; I1 terletak antara Fm dengan pusat optik kanta mata",
+            "Kanta mata berfungsi sebagai kanta pembesar; imej akhir I2: maya, diperbesar dan masih songsang",
+            "Pelarasan normal mikroskop: imej akhir terletak pada jarak penglihatan terdekat, iaitu 25 cm",
+            "Teleskop: dua kanta cembung — kanta objek dengan f panjang dan kanta mata dengan f pendek",
+            "Jarak antara kanta objek dengan kanta mata ialah L = fo + fm (pelarasan normal)",
+            "Sinar selari dari objek jauh ditumpukan pada satah fokus kanta objek → I1 nyata, songsang, diperkecil",
+            "Kanta mata membentuk imej akhir, I2: maya, songsang dan diperbesar berbanding objek",
+            "Pelarasan normal: imej akhir di infiniti; pembesaran teleskop M = fo/fm"
+          ]
+        },
+        {
+          "code": "6.5.3",
+          "title": "Aplikasi Kanta Bersaiz Kecil",
+          "nodes": [
+            "Kanta bersaiz kecil banyak digunakan dalam kamera telefon pintar dan televisyen litar tertutup (CCTV)",
+            "Telefon pintar nipis dan CCTV bersaiz kecil mempunyai kanta cembung yang bersaiz kecil",
+            "Kanta itu membentuk imej yang nyata, songsang dan diperkecil pada sensor",
+            "Jarak minimum antara sensor dengan pusat kanta sama dengan panjang fokus kanta kamera",
+            "Panjang fokus kanta kamera tidak boleh bernilai sifar → had ketebalan telefon pintar dan CCTV",
+            "Aktiviti 6.14: bincangkan aplikasi dan fungsi kanta bersaiz kecil dalam kamera telefon dan CCTV",
+            "Latihan 6.5: kanta mata fm = 7 cm; kanta objek fo = 14 atau 70 cm — lengkapkan M = fo/fm"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.6",
+      "title": "Pembentukan Imej oleh Cermin Sfera",
+      "subtopics": [
+        {
+          "code": "6.6.1",
+          "title": "Cermin Sfera dan Gambar Rajah Sinar",
+          "nodes": [
+            "Cermin sfera: sebahagian daripada sfera berongga yang terpotong; permukaan dalam → cermin cekung, permukaan luar → cermin cembung",
+            "Medan penglihatan: cermin satah sempit, cermin cekung sangat sempit, cermin cembung luas",
+            "Paksi utama: garis melalui pusat kelengkungan C (pusat sfera pembentuk cermin) dan kutub P; jejari r jarak C dengan P",
+            "Titik fokus, F: sinar selari dengan paksi utama tertumpu di situ (cekung) atau seolah-olah tercapah (cembung)",
+            "Jarak objek, u dari objek ke P; jarak imej, v dari imej ke P; panjang fokus f dari F ke P",
+            "Info Bestari: jejari kelengkungan cermin, r ialah dua kali panjang fokus cermin sfera, iaitu r = 2f",
+            "Cermin cekung: sinar cahaya yang melalui C dipantulkan balik mengikut lintasan asal",
+            "Cermin cekung: sinar selari paksi utama dipantulkan melalui titik fokus, F",
+            "Cermin cekung: sinar melalui F dipantulkan selari dengan paksi utama",
+            "Cermin cembung: sinar menuju C dipantulkan balik; sinar selari dipantulkan seolah-olah berpunca dari F",
+            "Cermin cembung: sinar menuju F dipantulkan selari dengan paksi utama",
+            "Cermin cekung: objek di infiniti v = f; objek lebih jauh dari C (u > 2f): f < v < 2f — nyata, songsang, diperkecil",
+            "Cermin cekung: u = 2f: v = 2f sama saiz; f < u < 2f: v > 2f — nyata, songsang, diperbesar",
+            "Cermin cekung: u = f imej di infiniti; u < f: v > u — maya, tegak, diperbesar; cermin cembung: semua imej maya, tegak, diperkecil"
+          ]
+        },
+        {
+          "code": "6.6.2",
+          "title": "Aplikasi Cermin Cekung dan Cermin Cembung",
+          "nodes": [
+            "Cermin solek: cermin cekung menghasilkan imej yang diperbesar untuk memudahkan persolekan",
+            "Cermin pergigian membentuk imej yang tegak dan lebih besar daripada objek",
+            "Pemantul lampu hadapan kereta: cermin parabola cekung mengekalkan keamatan cahaya pada jarak jauh",
+            "Cermin cembung di selekoh tajam meluaskan medan penglihatan pemandu",
+            "Cermin cembung dipasang di dalam bangunan atau pusat beli-belah untuk tujuan pengawasan",
+            "Cermin pandang belakang kenderaan menyediakan medan penglihatan yang luas",
+            "Cermin bintik buta (Blind Spot Mirror) ialah sejenis cermin cembung",
+            "Aktiviti 6.18: wajarkan penggunaan cermin cekung dan cermin cembung dalam kehidupan (Round Table)"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Pembiasan: perubahan laju cahaya antara medium berlainan ketumpatan optik → sinar membengkok",
+        "Hukum Snell: n1 sin θ1 = n2 sin θ2; n = sin i / sin r = c/v = H/h",
+        "Pantulan dalam penuh: dari medium tumpat ke kurang tumpat dengan i > c; sin c = 1/n",
+        "Sudut genting semakin kecil apabila indeks biasan medium semakin tinggi",
+        "Kanta cembung = kanta penumpu (f positif); kanta cekung = kanta pencapah (f negatif)",
+        "Tiga sinar utama rajah sinar kanta menentukan kedudukan dan ciri-ciri imej",
+        "Formula kanta nipis 1/f = 1/u + 1/v; pembesaran linear m = hi/ho = v/u",
+        "Peraturan tanda: f positif kanta cembung; v positif imej nyata; v negatif imej maya",
+        "Mikroskop majmuk: I1 nyata songsang diperbesar → I2 maya tegak diperbesar",
+        "Teleskop pelarasan normal: jarak kanta objek dengan kanta mata = fo + fm dan M = fo/fm",
+        "Cermin cekung membentuk imej nyata dan maya; cermin cembung sentiasa imej maya tegak diperkecil",
+        "Pelangi dan logamaya melibatkan pembiasan dan pantulan dalam penuh cahaya"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "n = c/v — indeks biasan; c = 3.0 × 10⁸ m s⁻¹, v laju cahaya (m s⁻¹)",
+        "n = sin i / sin r — indeks biasan daripada sudut (udara ke medium)",
+        "n1 sin θ1 = n2 sin θ2 — hukum Snell; θ sudut tuju dan sudut biasan (°)",
+        "n = H/h — dalam nyata ÷ dalam ketara; H dan h dalam unit yang sama",
+        "sin c = 1/n — sudut genting bagi sempadan medium dengan udara (c dalam °)",
+        "sin c = n2/n1 — sudut genting bagi sempadan dua medium",
+        "v = c/n — laju cahaya dalam medium (m s⁻¹)",
+        "1/f = 1/u + 1/v — formula kanta nipis; f, u, v dalam cm atau m",
+        "m = hi/ho = v/u — pembesaran linear (tiada unit)",
+        "M = fo/fm — pembesaran teleskop pada pelarasan normal",
+        "L = fo + fm — jarak kanta objek dengan kanta mata (pelarasan normal)",
+        "r = 2f — jejari kelengkungan cermin sfera",
+        "h = H − y — dalam ketara bagi Eksperimen 6.2 (H, y dalam cm)"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Eksperimen 6.1: tentukan indeks biasan blok kaca — kotak sinar, jangka sudut; i = 20°–60°",
+        "Analisis 6.1: plot r melawan i dan sin i melawan sin r; kecerunan graf sin i melawan sin r = indeks biasan",
+        "Eksperimen 6.2: kaedah tanpa paralaks tentukan indeks biasan air — H = 6.0–10.0 cm, ukur jarak y",
+        "Analisis 6.2: h = H − y; plot graf H melawan h; kecerunan graf = indeks biasan air",
+        "Eksperimen 6.3: kanta cembung f = 10.0 cm, u = 15.0–35.0 cm; plot graf 1/v melawan 1/u",
+        "Analisis 6.3: kecerunan dan pintasan graf 1/v–1/u digunakan untuk tentukan panjang fokus kanta",
+        "Aktiviti 6.3: blok kaca semi bulatan dan kotak sinar — tentukan sudut genting kaca (r = 90°)",
+        "Aktiviti 6.6: penunjuk laser ke aliran air dalam makmal gelap — perhatikan pantulan dalam penuh",
+        "Aktiviti 6.7 & 6.8: tiga alur cahaya selari dan objek jauh + skrin — tentukan titik F dan panjang fokus f",
+        "Nota amalan: Eksperimen 6.1 boleh dijalankan dengan perspeks; Eksperimen 6.3 lebih sesuai dalam makmal gelap"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "c = 3.0 × 10⁸ m s⁻¹ — laju cahaya dalam vakum",
+        "n vakum dan udara = 1.00; air = 1.33",
+        "n minyak zaitun = 1.46; perspeks = 1.50; kaca (crown) = 1.52",
+        "n kaca (flint) = 1.66; intan = 2.42",
+        "Sudut genting intan = 24.4°; prisma n = 1.49 → sudut genting 42.2°",
+        "n sentiasa lebih atau sama dengan 1; bertambah apabila ketumpatan optik bertambah",
+        "Peraturan tanda: f positif kanta cembung; f negatif kanta cekung; v positif nyata; v negatif maya",
+        "m < 1 diperkecil; m = 1 sama saiz; m > 1 diperbesar",
+        "Pelarasan normal mikroskop: imej akhir pada 25 cm; teleskop: L = fo + fm, M = fo/fm",
+        "r = 2f; periskop prisma: sudut tuju 45° > sudut genting prisma 42°"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Pembiasan — Pembengkokan sinar cahaya apabila alur cahaya merambat menerusi medium yang berketumpatan berlainan",
+        "Ketumpatan optik — Sifat suatu bahan lut sinar yang mempengaruhi kelajuan perambatan cahaya di dalam bahan itu",
+        "Sudut tuju — Sudut yang dibuat oleh sinar tuju dengan garis normal",
+        "Sudut biasan — Sudut yang dibuat oleh sinar terbias dengan garis normal",
+        "Garis normal — Garis yang berserenjang dengan garis tangen pada titik sentuhan permukaan suatu bahan",
+        "Dalam nyata — Jarak antara suatu objek dalam bahan optik dengan permukaan bahan yang menghadap pemerhati",
+        "Dalam ketara — Jarak antara imej bagi objek dalam bahan optik dengan permukaan bahan yang menghadap pemerhati",
+        "Imej nyata — Imej yang boleh dibentuk pada skrin",
+        "Imej maya — Imej yang tidak boleh dibentuk pada skrin",
+        "Pembesaran linear — Nisbah tinggi imej kepada tinggi objek",
+        "Cekung — Bentuk yang melengkung ke dalam",
+        "Cembung — Bentuk yang melengkung ke luar",
+        "Indeks biasan — Nisbah laju cahaya dalam vakum kepada laju cahaya dalam medium (n = c/v)",
+        "Sudut genting — Sudut tuju dalam medium tumpat apabila sudut biasan dalam medium kurang tumpat sama dengan 90°"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Sudut genting intan dalam udara ialah 24°: nyatakan maksud sudut genting dan tentukan indeks biasan intan.",
+        "Sinar cahaya dari udara ke air (n = 1.33) pada sudut 55°: tentukan sudut biasan dan laju cahaya dalam air.",
+        "Blokkaca n = 1.50 setebal 30.0 cm antara objek P dengan pemerhati: berapakah jarak objek P dengan imejnya?",
+        "Sinar masuk ke blok kaca semi bulatan pada 45° ke pusat blok (n = 1.52): mengapa sinar tidak berubah arah di titik masuk?",
+        "Laju cahaya dalam udara ialah 299 910 km s⁻¹: hitungkan indeks biasan udara dan jelaskan nilai yang diperoleh.",
+        "Imej maya terbentuk oleh kanta cembung: nyatakan ciri-ciri lain imej itu dan lengkapkan rajah sinar kanta.",
+        "Lilin di hadapan cermin cekung berpanjang fokus 2.4 cm: bagaimanakah pembesaran imej boleh ditambah?",
+        "Terangkan cara membina mikroskop majmuk dengan dua kanta cembung: jenis kanta, anggaran panjang fokus dan ciri imej."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Pembiasan: perubahan laju cahaya antara medium berlainan ketumpatan optik → sinar membengkok",
+          "Hukum Snell: n1 sin θ1 = n2 sin θ2; n = sin i / sin r = c/v = H/h",
+          "Pantulan dalam penuh: medium tumpat → kurang tumpat dengan i > c; sin c = 1/n",
+          "Kanta cembung = penumpu (f positif); kanta cekung = pencapah (f negatif)",
+          "Tiga sinar utama rajah sinar kanta menentukan kedudukan dan ciri imej",
+          "Formula kanta nipis 1/f = 1/u + 1/v; pembesaran linear m = hi/ho = v/u",
+          "Peraturan tanda: f positif kanta cembung; v positif imej nyata; v negatif imej maya",
+          "Mikroskop majmuk: I1 nyata songsang diperbesar → I2 maya tegak diperbesar",
+          "Teleskop pelarasan normal: jarak kanta = fo + fm dan pembesaran M = fo/fm",
+          "Cermin cekung: imej nyata dan maya; cermin cembung: sentiasa imej maya tegak diperkecil"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "n = c/v — indeks biasan; c = 3.0 × 10⁸ m s⁻¹",
+          "n = sin i / sin r — indeks biasan daripada sudut",
+          "n1 sin θ1 = n2 sin θ2 — hukum Snell",
+          "n = H/h — dalam nyata ÷ dalam ketara",
+          "sin c = 1/n — sudut genting dalam udara",
+          "sin c = n2/n1 — sudut genting sempadan dua medium",
+          "v = c/n — laju cahaya dalam medium (m s⁻¹)",
+          "1/f = 1/u + 1/v — formula kanta nipis (f, u, v)",
+          "m = hi/ho = v/u — pembesaran linear (tiada unit)",
+          "M = fo/fm — pembesaran teleskop (pelarasan normal)",
+          "L = fo + fm — jarak kanta objek dengan kanta mata",
+          "r = 2f — jejari kelengkungan cermin sfera"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Eksperimen 6.1: blok kaca, kotak sinar; i = 20°–60°; ukur r, kira sin i dan sin r",
+          "Analisis 6.1: plot r melawan i dan sin i melawan sin r; kecerunan = indeks biasan",
+          "Eksperimen 6.2: kaedah tanpa paralaks; H = 6.0–10.0 cm, ukur y, h = H − y",
+          "Analisis 6.2: plot graf H melawan h; kecerunan = indeks biasan air",
+          "Eksperimen 6.3: kanta cembung f = 10.0 cm, u = 15.0–35.0 cm; plot 1/v melawan 1/u",
+          "Aktiviti 6.3, 6.6, 6.8: sudut genting kaca; laser dalam aliran air; anggar f objek jauh"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "c = 3.0 × 10⁸ m s⁻¹ — laju cahaya dalam vakum",
+          "n vakum/udara = 1.00; air = 1.33",
+          "n minyak zaitun 1.46; perspeks 1.50; kaca crown 1.52",
+          "n kaca flint 1.66; intan 2.42",
+          "Sudut genting intan 24.4°; prisma n = 1.49 → c = 42.2°",
+          "Peraturan tanda: f+ cembung; f− cekung; v+ nyata; v− maya",
+          "m < 1 diperkecil; m = 1 sama saiz; m > 1 diperbesar",
+          "Pelarasan normal: mikroskop imej akhir 25 cm; teleskop L = fo + fm"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Pembiasan — Pembengkokan sinar cahaya merambat menerusi medium berketumpatan berlainan",
+          "Ketumpatan optik — Sifat bahan lut sinar yang mempengaruhi kelajuan perambatan cahaya",
+          "Sudut tuju — Sudut yang dibuat oleh sinar tuju dengan garis normal",
+          "Sudut biasan — Sudut yang dibuat oleh sinar terbias dengan garis normal",
+          "Dalam nyata — Jarak objek dalam bahan optik dengan permukaan bahan menghadap pemerhati",
+          "Dalam ketara — Jarak imej objek dengan permukaan bahan menghadap pemerhati",
+          "Imej nyata — Imej yang boleh dibentuk pada skrin",
+          "Imej maya — Imej yang tidak boleh dibentuk pada skrin",
+          "Pembesaran linear — Nisbah tinggi imej kepada tinggi objek",
+          "Cekung — Bentuk yang melengkung ke dalam",
+          "Cembung — Bentuk yang melengkung ke luar"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Sudut genting intan dalam udara ialah 24°: nyatakan maksud sudut genting dan tentukan indeks biasan intan.",
+          "Sinar dari udara ke air (n = 1.33) pada sudut 55°: tentukan sudut biasan dan laju cahaya dalam air.",
+          "Blokkaca n = 1.50 setebal 30.0 cm antara objek P dengan pemerhati: berapakah jarak objek dengan imejnya?",
+          "Sinar masuk blok kaca semi bulatan pada 45° ke pusat (n = 1.52): mengapa sinar tidak berubah arah di titik masuk?",
+          "Laju cahaya dalam udara ialah 299 910 km s⁻¹: hitungkan indeks biasan udara dan jelaskan nilainya.",
+          "Imej maya oleh kanta cembung: nyatakan ciri-ciri lain imej itu dan lengkapkan rajah sinar kanta.",
+          "Lilin di hadapan cermin cekung f = 2.4 cm: bagaimanakah pembesaran imej boleh ditambah?",
+          "Bina mikroskop majmuk dengan dua kanta cembung: jenis kanta, anggaran panjang fokus dan ciri imej."
+        ]
+      }
+    ]
+  ]
+}

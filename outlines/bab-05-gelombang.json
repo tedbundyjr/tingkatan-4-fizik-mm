@@ -1,0 +1,673 @@
+{
+  "chapter": 5,
+  "slug": "bab-05-gelombang",
+  "title": "Gelombang",
+  "subject": "Fizik Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Fizik KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 5: GELOMBANG",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "5.1",
+      "title": "Asas Gelombang",
+      "subtopics": [
+        {
+          "code": "5.1.1",
+          "title": "Gelombang",
+          "nodes": [
+            "Gelombang terhasil apabila satu sistem berayun atau bergetar di dalam suatu medium",
+            "Getaran dan ayunan ialah gerakan ulang-alik pada kedudukan keseimbangan mengikut lintasan tertutup",
+            "Aktiviti 5.1: ayunan ladung besi di hujung spring menyentuh permukaan air → gelombang air",
+            "Aktiviti 5.1: getaran tala bunyi dalam udara menghasilkan gelombang bunyi",
+            "Aktiviti 5.2: gerakkan hujung slinki sisi ke sisi → hujung B merasai tenaga; reben hanya bergetar",
+            "Perambatan gelombang memindahkan tenaga dari satu tempat ke tempat lain tanpa pemindahan jirim",
+            "Reben pada slinki cuma bergetar sekitar kedudukan tetap, tidak bergerak bersama tenaga",
+            "Gelombang dihasilkan apabila suatu medium digetarkan di satu tempat yang tertentu",
+            "Belulang kompang dipalu menghasilkan gelombang bunyi; objek jatuh ke permukaan air menghasilkan gelombang air"
+          ]
+        },
+        {
+          "code": "5.1.2",
+          "title": "Jenis Gelombang",
+          "nodes": [
+            "Profil gelombang: rupa bentuk spring slinki semasa gelombang merambat melaluinya",
+            "Gelombang progresif: profil gelombang merambat dengan masa sepanjang arah perambatan",
+            "Contoh gelombang progresif: getaran anak itik di permukaan air; profil merambat ke semua arah",
+            "Gelombang pegun: profil gelombang tidak merambat dengan masa",
+            "Gelombang pegun terhasil apabila dua gelombang progresif serupa bertembung dalam arah bertentangan",
+            "Contoh gelombang pegun: tali gitar dipetik, ukulele, seruling dan gendang",
+            "Gelombang mekanik memerlukan medium untuk memindahkan tenaga; terdiri daripada getaran zarah medium",
+            "Contoh gelombang mekanik: gelombang air, gelombang bunyi dan gelombang seismik di atas permukaan Bumi",
+            "Gelombang elektromagnet tidak memerlukan medium; terdiri daripada ayunan medan elektrik dan medan magnet yang berserenjang",
+            "Contoh gelombang elektromagnet: gelombang radio, gelombang cahaya dan sinar gama"
+          ]
+        },
+        {
+          "code": "5.1.3",
+          "title": "Gelombang Melintang dan Gelombang Membujur",
+          "nodes": [
+            "Dua jenis gelombang progresif: gelombang melintang dan gelombang membujur",
+            "Gelombang melintang: zarah-zarah medium bergetar pada arah yang berserenjang dengan arah perambatan",
+            "Gelombang melintang terdiri daripada puncak dan lembangan yang berturutan",
+            "Contoh gelombang melintang: gelombang radio, gelombang cahaya dan gelombang air",
+            "Gelombang membujur: zarah-zarah medium bergetar pada arah yang selari dengan arah perambatan",
+            "Gelombang membujur terdiri daripada bahagian mampatan dan renggangan yang berturutan",
+            "Contoh gelombang membujur: gelombang bunyi",
+            "Aktiviti 5.3: slinki digerakkan sisi ke sisi (melintang) dan ke depan-belakang (membujur)",
+            "Gempa bumi menghasilkan gelombang-P (membujur) dan gelombang-S (melintang) dengan laju yang berbeza",
+            "Analisis beza masa antara gelombang-P dan gelombang-S membantu menentukan pusat gempa bumi"
+          ]
+        },
+        {
+          "code": "5.1.4",
+          "title": "Ciri-ciri Gelombang",
+          "nodes": [
+            "Amplitud, A — sesaran maksimum suatu zarah dari kedudukan keseimbangan",
+            "Tempoh, T — masa yang diambil oleh suatu zarah untuk membuat satu ayunan lengkap",
+            "Frekuensi, f — bilangan ayunan lengkap atau bilangan gelombang yang dihasilkan dalam satu saat",
+            "Panjang gelombang, λ — jarak antara dua titik sefasa yang berturutan",
+            "Laju gelombang, v — jarak yang dilalui sesaat oleh profil gelombang",
+            "Kedudukan keseimbangan ialah kedudukan asal zarah sebelum suatu sistem berayun",
+            "Sesaran ialah jarak suatu zarah dari kedudukan keseimbangan",
+            "Frekuensi berkaitan dengan tempoh melalui f = 1/T; unit frekuensi ialah hertz (Hz)",
+            "Dalam masa t = T, profil gelombang merambat melalui jarak yang sama dengan panjang gelombang, λ",
+            "Laju gelombang, v = λ/T — jarak yang dilalui dalam satu tempoh",
+            "Laju gelombang, v = fλ (kerana f = 1/T); unit laju ialah m s⁻¹",
+            "Titik sefasa: X1, X2, X3, X4 dan Y1, Y2, Y3 (melintang); P1–P4 dan Q1–Q3 (membujur)"
+          ]
+        },
+        {
+          "code": "5.1.5",
+          "title": "Melakar dan Mentafsir Graf Gelombang",
+          "nodes": [
+            "Dua graf boleh dilukis untuk perubahan sesaran zarah: graf sesaran melawan masa dan graf sesaran melawan jarak",
+            "Aktiviti 5.5: lakar graf sesaran melawan masa dengan amplitud A = 5 cm dan tempoh T = 0.4 s",
+            "Aktiviti 5.5: lakar graf sesaran melawan jarak dengan amplitud A = 5 cm dan panjang gelombang λ = 4 cm",
+            "Graf sesaran melawan masa memberi maklumat amplitud, tempoh dan frekuensi (f = 1/T)",
+            "Graf sesaran melawan jarak memberi maklumat amplitud dan panjang gelombang, λ",
+            "Amplitud A dibaca daripada sesaran maksimum pada kedua-dua graf",
+            "Tempoh T diukur antara dua puncak berturutan pada graf sesaran melawan masa",
+            "Panjang gelombang λ diukur antara dua puncak berturutan pada graf sesaran melawan jarak",
+            "Aktiviti 5.6: daripada graf sesaran masa, A = 3 cm, T = 0.5 s dan f = 2 Hz",
+            "Aktiviti 5.6: daripada graf sesaran jarak, λ = 16 cm → laju v = fλ = 32 cm s⁻¹"
+          ]
+        },
+        {
+          "code": "5.1.6",
+          "title": "Menentukan Panjang Gelombang, Frekuensi dan Laju Gelombang",
+          "nodes": [
+            "Tangki riak digunakan di dalam makmal untuk mengkaji gelombang air",
+            "Komponen tangki riak: takung air, penjana gelombang, stroboskop digital xenon, cermin, skrin kaca dan penggetar",
+            "Penggetar satah menghasilkan gelombang satah; penggetar sfera menghasilkan gelombang membulat",
+            "Aktiviti 5.7: laraskan frekuensi stroboskop digital xenon supaya imej pada skrin kelihatan pegun",
+            "Panjang gelombang air diukur dengan pembaris sebagai jarak antara dua jalur cerah yang berturutan",
+            "Frekuensi gelombang air ditentukan oleh frekuensi penggetar yang melaraskan imej pegun",
+            "Laju gelombang dikira menggunakan rumus v = fλ",
+            "Nota: jika tiada stroboskop digital xenon, stroboskop tangan boleh digunakan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.2",
+      "title": "Pelembapan dan Resonans",
+      "subtopics": [
+        {
+          "code": "5.2.1",
+          "title": "Pelembapan dan Resonans",
+          "nodes": [
+            "Sistem ayunan yang disesar dan dilepaskan berayun pada satu frekuensi yang tertentu, iaitu frekuensi asli",
+            "Aktiviti 5.8: bandul ringkas beg gula pasir (benang 120 cm) berayun di atas kertas hitam yang ditarik",
+            "Corak gula pasir menunjukkan amplitud ayunan berkurang dengan masa (A1 > A2 > A3 > A4)",
+            "Pelembapan ialah pengurangan amplitud suatu sistem ayunan akibat kehilangan tenaga",
+            "Pelembapan luaran: sistem kehilangan tenaga untuk mengatasi daya geseran atau rintangan udara",
+            "Pelembapan dalaman: sistem kehilangan tenaga kerana renggangan dan mampatan zarah yang bergetar",
+            "Semasa pelembapan, frekuensi ayunan adalah kekal manakala amplitud ayunan berkurang",
+            "Kesan pelembapan diatasi dengan daya luar berkala; sistem dikatakan melakukan ayunan paksa",
+            "Resonans berlaku apabila daya luar yang dikenakan mempunyai frekuensi sama dengan frekuensi asli sistem",
+            "Semasa resonans: sistem berayun dengan frekuensi aslinya dan berayun dengan amplitud maksimum",
+            "Aktiviti 5.9A: tala bunyi P menggetarkan tala Q (frekuensi sama) secara resonans walaupun tidak diketuk",
+            "Aktiviti 5.9B: bandul Barton — bandul C (panjang sama dengan X) berayun dengan amplitud paling besar"
+          ]
+        },
+        {
+          "code": "5.2.2",
+          "title": "Kesan Resonans kepada Kehidupan",
+          "nodes": [
+            "Tenaga dipindahkan daripada tala bunyi P kepada tala bunyi Q semasa resonans",
+            "Bandul C berayun dengan amplitud paling besar kerana frekuensi aslinya sama dengan bandul X",
+            "Jambatan Gantung Tacoma Narrows (1940) runtuh apabila angin menyebabkan jambatan berayun resonans",
+            "London Millennium Footbridge (Jun 2000) berayun di luar jangkaan apabila 2 000 pejalan kaki berjalan",
+            "Resonans digunakan dalam penalaan peralatan muzik",
+            "Ayunan paksa pada frekuensi asli memulihkan tenaga yang hilang akibat pelembapan",
+            "Aktiviti 5.10: cari, tonton dan bentangkan contoh kesan resonans dalam kehidupan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.3",
+      "title": "Pantulan Gelombang",
+      "subtopics": [
+        {
+          "code": "5.3.1",
+          "title": "Muka Gelombang",
+          "nodes": [
+            "Semua gelombang menunjukkan fenomena pantulan; contoh: gelombang laut dipantul oleh benteng",
+            "Muka gelombang ialah garis yang menyambungkan titik-titik sefasa dalam suatu gelombang",
+            "Titik pada muka gelombang berada pada jarak yang sama dari sumber getaran dan mempunyai sesaran yang sama",
+            "Arah perambatan gelombang adalah serenjang dengan muka gelombang",
+            "Panjang gelombang, λ sama dengan jarak antara dua muka gelombang yang berturutan",
+            "Muka gelombang boleh berbentuk satah (gelombang satah) atau bulat (gelombang membulat)",
+            "Sinar cahaya melalui air dalam tangki riak membentuk siri jalur cerah dan jalur gelap pada skrin",
+            "Aktiviti 5.11: kaji pantulan gelombang air satah dengan pemantul satah, stroboskop dan pembaris",
+            "Selepas pantulan: sudut tuju sama dengan sudut pantulan",
+            "Selepas pantulan: panjang gelombang, frekuensi dan laju gelombang tidak berubah",
+            "Selepas pantulan: hanya arah perambatan gelombang yang berubah",
+            "Stroboskop membekukan gelombang tuju dan pantulan serentak → frekuensi kedua-duanya sama"
+          ]
+        },
+        {
+          "code": "5.3.2",
+          "title": "Melukis Rajah Pantulan Gelombang Air",
+          "nodes": [
+            "Langkah 1: lukis anak panah AB berserenjang dengan muka gelombang tuju → arah perambatan tuju",
+            "Langkah 2: lukis garis normal BN yang serenjang dengan pemantul satah",
+            "Langkah 3: lukis anak panah BC dengan sudut CBN sama dengan sudut ABN → arah perambatan pantulan",
+            "Langkah 4: lukis garis-garis berserenjang dengan BC untuk muka gelombang pantulan",
+            "Panjang gelombang pantulan hendaklah sama dengan panjang gelombang tuju",
+            "Garis normal ialah garis yang serenjang dengan pemantul pada titik jatuh gelombang",
+            "Sudut tuju, i dan sudut pantulan, r diukur antara arah perambatan dengan garis normal"
+          ]
+        },
+        {
+          "code": "5.3.3",
+          "title": "Aplikasi Pantulan Gelombang dalam Kehidupan Harian",
+          "nodes": [
+            "Gelombang ultrasonik dipantulkan oleh organ dalaman atau fetus memudahkan pemeriksaan perubatan",
+            "SONAR: transduser memancarkan gelombang ultrasonik; pantulan daripada ikan kembali ke transduser",
+            "Gelombang radio dari satelit komunikasi dipantulkan oleh antena parabola ke hon suapan",
+            "Perbezaan corak pantulan bunyi batu-batu membolehkan lokasi, kedalaman dan struktur dasar laut dikenal pasti",
+            "Teknologi pemantulan ultrasonik membantu mengesan kawasan yang mempunyai banyak ikan",
+            "Pegawai Sains (Fizik) pengimejan diagnostik memastikan radas sinaran diselenggara dan ditentukur"
+          ]
+        },
+        {
+          "code": "5.3.4",
+          "title": "Penyelesaian Masalah Pantulan Gelombang",
+          "nodes": [
+            "Contoh 1: ultrasonik 25 kHz, laju 1 500 m s⁻¹, sela masa penghantaran dan penerimaan 120 ms",
+            "Gelombang pergi dan balik: jarak dilalui = dua kali kedalaman laut, iaitu 2d = vt",
+            "Kedalaman laut, d = vt/2 = 1 500(120 × 10⁻³)/2 = 90 m",
+            "Panjang gelombang, λ = v/f = 1 500 ÷ (25 × 10³) = 0.06 m",
+            "Langkah penyelesaian masalah: senaraikan maklumat dengan simbol → tulis rumus → gantian numerikal",
+            "Latihan 5.3: sela masa 0.06 s dan laju 1 500 m s⁻¹ — tentukan kedalaman laut dengan d = vt/2",
+            "Pantulan gelombang ultrasonik digunakan untuk mengukur kedalaman laut (prinsip sonar)"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.4",
+      "title": "Pembiasan Gelombang",
+      "subtopics": [
+        {
+          "code": "5.4.1",
+          "title": "Pembiasan Gelombang",
+          "nodes": [
+            "Pembiasan gelombang: perubahan arah perambatan gelombang disebabkan perubahan laju antara medium",
+            "Laju gelombang air dipengaruhi oleh kedalaman air",
+            "Laju gelombang bunyi dipengaruhi oleh ketumpatan udara",
+            "Laju gelombang cahaya dipengaruhi oleh ketumpatan optik medium",
+            "Aktiviti 5.12: gelombang satah merambat dari kawasan air dalam ke kawasan air cetek (kepingan perspeks)",
+            "Dari dalam ke cetek: sudut tuju lebih besar daripada sudut biasan; dibiaskan mendekati garis normal",
+            "Dari dalam ke cetek: laju berkurang, panjang gelombang berkurang, frekuensi tidak berubah",
+            "Dari cetek ke dalam: sudut tuju lebih kecil daripada sudut biasan; dibiaskan menjauhi garis normal",
+            "Dari cetek ke dalam: laju bertambah, panjang gelombang bertambah, frekuensi tidak berubah",
+            "Frekuensi tidak berubah kerana ditentukan oleh frekuensi getaran di sumber gelombang",
+            "Kerana f malar, perubahan laju menyebabkan panjang gelombang berubah (v = fλ)",
+            "Muka gelombang laut melengkung semasa menuju tepi pantai disebabkan oleh pembiasan"
+          ]
+        },
+        {
+          "code": "5.4.2",
+          "title": "Melukis Rajah Pembiasan Gelombang Air",
+          "nodes": [
+            "Langkah 1: lukis anak panah AB berserenjang dengan muka gelombang tuju",
+            "Langkah 2: lukis garis normal yang berserenjang dengan sempadan kawasan dalam dan cetek di titik B",
+            "Langkah 3: lukis anak panah BC lebih mendekati garis normal daripada AB (dari dalam ke cetek)",
+            "Langkah 4: lukis tiga garis berserenjang BC; muka gelombang biasan lebih rapat daripada muka tuju",
+            "Dari kawasan cetek ke dalam: arah perambatan gelombang biasan menjauhi garis normal",
+            "Muka gelombang biasan lebih rapat kerana panjang gelombang berkurang di kawasan cetek",
+            "Aktiviti 5.13: lengkapkan rajah pembiasan bagi dua kedalaman berbeza pada satu sudut tuju"
+          ]
+        },
+        {
+          "code": "5.4.3",
+          "title": "Fenomena Pembiasan Gelombang dalam Kehidupan",
+          "nodes": [
+            "Waktu siang: udara permukaan Bumi lebih panas; bunyi bergerak lebih laju dalam udara panas",
+            "Waktu siang: gelombang bunyi dibiaskan menjauhi permukaan Bumi → pemerhati mendengar bunyi lemah",
+            "Waktu malam: udara permukaan lebih sejuk; gelombang bunyi dibiaskan mendekati Bumi → bunyi lebih kuat",
+            "Tanjung ialah kawasan air cetek manakala teluk ialah kawasan air dalam",
+            "Sebelum menghampiri pantai, muka gelombang hampir lurus dan selari kerana kelajuan seragam",
+            "Ke tanjung: laju lebih rendah dan panjang gelombang lebih kecil; ke teluk: laju lebih tinggi",
+            "Muka gelombang membengkok dan mengikut bentuk tepi pantai",
+            "Pembiasan menumpukan tenaga di tanjung → amplitud ombak lebih tinggi; teluk lebih tenang",
+            "Aktiviti 5.14: cari dan bentangkan fenomena semula jadi pembiasan gelombang"
+          ]
+        },
+        {
+          "code": "5.4.4",
+          "title": "Penyelesaian Masalah Pembiasan Gelombang",
+          "nodes": [
+            "Semasa pembiasan: frekuensi kekal, manakala laju dan panjang gelombang berubah",
+            "Di kawasan dalam: v1 = fλ1; di kawasan cetek: v2 = fλ2",
+            "Hubungan: v1/λ1 = v2/λ2, iaitu v1/v2 = λ1/λ2",
+            "Contoh 1: λ = 2 cm dan v = 8 cm s⁻¹ (cetek); v = 12 cm s⁻¹ (dalam) → λ2 = 3 cm",
+            "Contoh 2: λ1 = 12 ÷ 4 = 3 cm dan λ2 = 12 ÷ 8 = 1.5 cm dibaca daripada rajah",
+            "Contoh 2: v1 = 18 cm s⁻¹, λ1 = 3 cm, λ2 = 1.5 cm → v2 = 9 cm s⁻¹",
+            "Latihan 5.4: f = 10.0 Hz dan v = 30 cm s⁻¹ (dalam) → λ = v/f = 3 cm"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.5",
+      "title": "Pembelauan Gelombang",
+      "subtopics": [
+        {
+          "code": "5.5.1",
+          "title": "Pembelauan Gelombang",
+          "nodes": [
+            "Pembelauan gelombang: penyebaran gelombang apabila merambat melalui suatu celah atau tepi penghalang",
+            "Muka gelombang laut berubah dari satah (kawasan A) kepada membulat (kawasan B) melalui celah benteng",
+            "Pembelauan boleh berlaku kepada gelombang air, cahaya dan bunyi",
+            "Aktiviti 5.15A: celah dibuat hampir sama dengan panjang gelombang; perhatikan sebelum dan selepas celah",
+            "Aktiviti 5.15B: alur laser melalui celah tunggal lebar dan sempit; lubang jarum besar dan kecil",
+            "Celah sempit atau lubang jarum kecil menghasilkan corak belauan yang lebih menyebar pada skrin",
+            "Aktiviti 5.15C: bunyi 500 Hz masih didengar di kedudukan Y walaupun pembesar suara tidak kelihatan",
+            "Selepas pembelauan: panjang gelombang, frekuensi dan laju gelombang tidak berubah",
+            "Selepas pembelauan: amplitud berkurang kerana tenaga gelombang tersebar pada kawasan lebih luas",
+            "Selepas pembelauan: arah perambatan berubah dari satu arah kepada banyak arah",
+            "Bunyi tersebar mengelilingi penjuru bangunan — contoh corak belauan gelombang bunyi"
+          ]
+        },
+        {
+          "code": "5.5.2",
+          "title": "Faktor-faktor Pembelauan Gelombang",
+          "nodes": [
+            "Aktiviti 5.16A: saiz celah lebih besar daripada panjang gelombang vs hampir sama dengan λ",
+            "Aktiviti 5.16B: saiz celah 1 cm; laraskan frekuensi penjana untuk λ lebih kecil dan lebih panjang",
+            "Panjang gelombang tetap: celah lebar → penyebaran kurang ketara; celah sempit → lebih ketara",
+            "Saiz celah tetap: λ pendek → penyebaran kurang ketara; λ panjang → penyebaran lebih ketara",
+            "Pembelauan lebih ketara apabila saiz celah hampir sama dengan panjang gelombang",
+            "Faktor yang mempengaruhi pembelauan: saiz celah dan panjang gelombang",
+            "Rajah 5.52 merumuskan kesan saiz celah dan panjang gelombang ke atas pembelauan",
+            "Simulasi komputer boleh digunakan untuk mengkaji pembelauan gelombang air"
+          ]
+        },
+        {
+          "code": "5.5.3",
+          "title": "Melukis Corak Pembelauan Gelombang Air",
+          "nodes": [
+            "Jadual 5.10: lakar corak pembelauan bagi celah lebar dan celah sempit (panjang gelombang tetap)",
+            "Jadual 5.10: lakar corak bagi panjang gelombang pendek dan panjang (saiz celah tetap)",
+            "Muka gelombang menyebar bermula dari celah selepas gelombang melaluinya",
+            "Jarak antara muka gelombang kekal sama sebelum dan selepas celah (panjang gelombang tidak berubah)",
+            "Arah perambatan berubah daripada satu arah kepada banyak arah selepas celah",
+            "Amplitud gelombang terbelau lebih kecil berbanding amplitud gelombang tuju",
+            "Latihan 5.5: lengkapkan rajah dengan melukiskan corak pembelauan bagi empat keadaan celah"
+          ]
+        },
+        {
+          "code": "5.5.4",
+          "title": "Pembelauan Gelombang dalam Kehidupan Harian",
+          "nodes": [
+            "Pembelauan gelombang air melalui celah benteng menghasilkan kawasan air tenang untuk persinggahan kapal",
+            "Hologram pada kad bank (debit dan kredit) dihasilkan oleh kesan pembelauan cahaya",
+            "Gelombang infrasonik gajah mempunyai panjang gelombang yang panjang untuk komunikasi jarak jauh",
+            "Bunyi dari televisyen didengar oleh budak di bilik walaupun tidak dapat melihat TV (Latihan 5.5)",
+            "Aktiviti 5.17: kumpul dan bentangkan maklumat aplikasi pembelauan air, cahaya dan bunyi"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.6",
+      "title": "Interferens Gelombang",
+      "subtopics": [
+        {
+          "code": "5.6.1",
+          "title": "Prinsip Superposisi dan Interferens",
+          "nodes": [
+            "Prinsip superposisi: sesaran paduan ialah hasil tambah sesaran individu bagi dua gelombang",
+            "Interferens gelombang: superposisi dua atau lebih gelombang dari sumber gelombang koheren",
+            "Sumber koheren: frekuensi kedua-dua gelombang adalah sama dan beza fasa adalah tetap",
+            "Interferens membina: dua puncak → sesaran paduan A + A = 2A; dua lembangan → (−A) + (−A) = −2A",
+            "Interferens memusnah: satu puncak dan satu lembangan → sesaran paduan A + (−A) = 0",
+            "Aktiviti 5.18: simulasi superposisi puncak-puncak, lembangan-lembangan dan puncak-lembangan",
+            "Aktiviti 5.19A: dua penggetar sfera menghasilkan corak interferens; ubah jarak sumber dan frekuensi",
+            "Aktiviti 5.19B: dwicelah Young — laser melalui dwicelah dengan jarak pemisahan yang berbeza",
+            "Corak interferens cahaya: pinggir cerah (interferens membina) dan pinggir gelap (interferens memusnah)",
+            "Aktiviti 5.19C: pembesar suara pada 1 000 Hz; mikrofon bergerak sepanjang PQ mencatat bunyi kuat/perlahan",
+            "Gelombang bunyi: bunyi kuat di kawasan interferens membina, bunyi perlahan di kawasan interferens memusnah",
+            "Corak interferens gelombang air: kawasan cerah (membina), kawasan gelap (memusnah), kawasan kelabu seragam",
+            "Titik antinod (P, Q) berlaku interferens membina; titik nod (R) berlaku interferens memusnah",
+            "Eksperimen interferens cahaya dikenali sebagai eksperimen dwicelah Young (Thomas Young)"
+          ]
+        },
+        {
+          "code": "5.6.2",
+          "title": "Melukis Corak Interferens",
+          "nodes": [
+            "Aktiviti 5.20 corak A: jarak sumber a = 4 cm; muka gelombang jejari 1 hingga 7 cm",
+            "Corak B: a = 6 cm dengan jejari sama — bandingkan dengan corak A",
+            "Corak C: a = 4 cm; jejari 1.5, 3.0, 4.5, 6.0 dan 7.5 cm — bandingkan dengan corak A",
+            "Tandakan semua titik antinod dan titik nod pada setiap corak yang dilukis",
+            "Lukis tiga garis antinod dan dua garis nod pada setiap corak interferens",
+            "Muka gelombang dilukis sebagai bulatan berjejari 1 cm, 2 cm, 3 cm … daripada dua sumber",
+            "Analisis corak: bandingkan jarak garis antinod apabila a atau λ berubah"
+          ]
+        },
+        {
+          "code": "5.6.3",
+          "title": "Hubung Kait Pemboleh Ubah Corak Interferens",
+          "nodes": [
+            "Empat pemboleh ubah dalam corak interferens: λ, a, x dan D",
+            "λ = panjang gelombang; a = jarak pemisahan antara dua sumber koheren",
+            "x = jarak pemisahan antara dua garis antinod atau garis nod yang bersebelahan",
+            "D = jarak tegak dari sumber koheren ke kedudukan x yang dilukis",
+            "Aktiviti 5.21: bandingkan Corak 1 dan 2 untuk mendapat hubungan antara x dengan a",
+            "Aktiviti 5.21: bandingkan Corak 2 dan 3 untuk mendapat hubungan antara x dengan λ",
+            "Hubungan antara keempat-empat pemboleh ubah: x = λD/a",
+            "Panjang gelombang, λ = ax/D daripada corak interferens gelombang"
+          ]
+        },
+        {
+          "code": "5.6.4",
+          "title": "Penyelesaian Masalah Interferens Gelombang",
+          "nodes": [
+            "Contoh 1: pemisahan celah a = 0.4 mm = 0.4 × 10⁻³ m",
+            "Jarak pinggir cerah bersebelahan x = 4.5 mm = 4.5 × 10⁻³ m; jarak skrin D = 3.0 m",
+            "λ = ax/D = (0.4 × 10⁻³)(4.5 × 10⁻³)/3.0 = 6.0 × 10⁻⁷ m",
+            "Tukar semua unit kepada meter sebelum menggantikan nilai dalam λ = ax/D",
+            "x diukur antara dua pinggir cerah bersebelahan atau dua pinggir gelap bersebelahan",
+            "Latihan 5.6: a = 0.30 mm, D = 2.5 m, x = 4.6 mm — hitungkan panjang gelombang cahaya hijau",
+            "Penilaian Prestasi: a = 0.30 mm, D = 2.70 m, x = 4.0 mm → λ = 4.44 × 10⁻⁷ m"
+          ]
+        },
+        {
+          "code": "5.6.5",
+          "title": "Aplikasi Interferens Gelombang dalam Kehidupan Harian",
+          "nodes": [
+            "Luan bebuli menjana gelombang yang berinterferens memusnah dengan gelombang haluan kapal",
+            "Interferens memusnah menjadikan air sekitar kapal lebih tenang dan mengurangkan seretan air",
+            "Salutan anti-pantulan pada kanta menyebabkan cahaya terpantul berinterferens memusnah",
+            "Salutan kanta membantu penglihatan lebih jelas dan mengelak pembentukan imej pada kanta cermin mata",
+            "Fon kepala kapal terbang: gelombang bunyi hingar berinterferens memusnah dengan bunyi sekeliling",
+            "Aktiviti 5.22: kumpul maklumat aplikasi interferens gelombang dalam kehidupan harian"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.7",
+      "title": "Gelombang Elektromagnet",
+      "subtopics": [
+        {
+          "code": "5.7.1",
+          "title": "Ciri-ciri Gelombang Elektromagnet",
+          "nodes": [
+            "Gelombang elektromagnet terdiri daripada medan elektrik dan medan magnet yang berserenjang antara satu sama lain",
+            "Gelombang elektromagnet merupakan gelombang melintang",
+            "Tidak memerlukan medium perambatan dan boleh merambat melalui vakum",
+            "Laju dalam vakum, c = 3.00 × 10⁸ m s⁻¹; laju lebih kecil di dalam medium",
+            "Menunjukkan fenomena pantulan, pembiasan, pembelauan dan interferens jika keadaannya sesuai",
+            "Rumus v = fλ ditulis semula sebagai c = fλ bagi gelombang elektromagnet",
+            "Tenaga yang dibawa berkadar terus dengan frekuensinya; gama dan sinar-X membawa tenaga besar",
+            "1801: Thomas Young menunjukkan cahaya ialah gelombang menerusi eksperimen interferens",
+            "1862: James Maxwell mengemukakan teori bahawa cahaya ialah gelombang elektromagnet",
+            "1887: Heinrich Hertz menjana satu jenis gelombang elektromagnet, iaitu gelombang radio",
+            "Awal abad ke-20: tujuh jenis gelombang elektromagnet dikenal pasti"
+          ]
+        },
+        {
+          "code": "5.7.2",
+          "title": "Spektrum Elektromagnet",
+          "nodes": [
+            "Tujuh jenis gelombang elektromagnet membentuk satu spektrum selanjar",
+            "Spektrum selanjar: tiada sempadan yang tertentu mengasingkan dua jenis gelombang yang bersebelahan",
+            "Tertib panjang gelombang menaik: gama → sinar-X → ultraungu → cahaya nampak → inframerah → mikro → radio",
+            "Tertib frekuensi menaik: gelombang radio → mikro → inframerah → cahaya nampak → ultraungu → sinar-X → gama",
+            "Cahaya nampak terletak antara sinaran ultraungu dan sinaran inframerah",
+            "Panjang gelombang cahaya nampak: 400 nm hingga 750 nm",
+            "Julat panjang gelombang spektrum: 10⁻¹¹ m hingga 10⁴ m",
+            "Julat frekuensi spektrum: 10²⁰ Hz (sinar gama) hingga 10⁴ Hz (gelombang radio)",
+            "Sinar gama dan sinar-X membawa tenaga besar; perlu diurus supaya tidak membahayakan pengguna"
+          ]
+        },
+        {
+          "code": "5.7.3",
+          "title": "Aplikasi Gelombang Elektromagnet",
+          "nodes": [
+            "Gelombang radio: komunikasi radio jarak jauh, penyiaran radio dan TV, WiFi, Bluetooth, imbasan lapangan terbang",
+            "Gelombang mikro: komunikasi satelit, rangkaian telefon bimbit, pengesanan radar dan memasak",
+            "Sinaran inframerah: memasak, melihat dalam gelap, mengeringkan cat, rawatan sakit otot, alat kawalan jauh",
+            "Cahaya nampak: penglihatan, fotografi, fotosintesis, laser pemotongan logam dan gentian optik",
+            "Sinaran ultraungu: mengeraskan tampalan gigi, kesahihan wang kertas, penulenan air dan pensterilan",
+            "Sinar-X: imej tulang, pemeriksaan sambungan kimpalan, pengimbas bagasi dan keaslian lukisan",
+            "Sinar gama: radioterapi membunuh sel kanser, pensterilan alat pembedahan, pemprosesan makanan",
+            "Aktiviti 5.24 (STEM): kumpul aplikasi, faktor pendedahan berlebihan, kesan mudarat dan langkah pengurangan",
+            "Telefon pintar boleh dikonfigurasi sebagai alat kawalan jauh televisyen atau penghawa dingin"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Gelombang memindahkan tenaga dari satu tempat ke tempat lain tanpa memindahkan jirim medium",
+        "Progresif merambat; pegun tidak merambat; melintang berserenjang dan membujur selari dengan arah perambatan",
+        "v = fλ; frekuensi kekal semasa pantulan, pembiasan dan pembelauan — laju dan λ boleh berubah",
+        "Pelembapan: amplitud berkurang, frekuensi kekal; diatasi dengan daya luar berkala (ayunan paksa)",
+        "Resonans: daya luar berfrekuensi sama dengan frekuensi asli → sistem berayun dengan amplitud maksimum",
+        "Pantulan: sudut tuju = sudut pantulan; λ, f dan laju tidak berubah, hanya arah berubah",
+        "Pembiasan: perubahan laju antara medium mengubah arah perambatan; frekuensi tidak berubah",
+        "Pembelauan: penyebaran pada celah; λ, f dan laju kekal, amplitud berkurang, arah menyebar",
+        "Interferens daripada sumber koheren menghasilkan interferens membina (2A) atau memusnah (0)",
+        "Corak interferens diterangkan oleh nod dan antinod; panjang gelombang, λ = ax/D",
+        "Gelombang elektromagnet ialah gelombang melintang tanpa medium; c = 3.00 × 10⁸ m s⁻¹ dalam vakum"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "f = 1/T — frekuensi (Hz) bagi tempoh (s)",
+        "T = 1/f — tempoh (s) bagi frekuensi (Hz)",
+        "v = λ/T — laju gelombang (m s⁻¹) = panjang gelombang ÷ tempoh",
+        "v = fλ — laju gelombang (m s⁻¹); f dalam Hz, λ dalam m",
+        "λ = v/f — panjang gelombang (m)",
+        "c = 3.00 × 10⁸ m s⁻¹ — laju gelombang elektromagnet dalam vakum",
+        "c = fλ — laju, frekuensi dan panjang gelombang elektromagnet",
+        "2d = vt → d = vt/2 — kedalaman laut (m) daripada sela masa pantulan ultrasonik",
+        "v1/λ1 = v2/λ2 — pembiasan: nisbah laju kepada panjang gelombang kekal kerana f kekal",
+        "x = λD/a — jarak dua garis antinod atau nod bersebelahan (m)",
+        "λ = ax/D — panjang gelombang daripada corak interferens (m)",
+        "Sesaran paduan = sesaran individu 1 + sesaran individu 2 (prinsip superposisi)",
+        "Interferens membina: sesaran paduan 2A; interferens memusnah: sesaran paduan 0"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 5.1–5.2: spring-ladung, tala bunyi dan slinki-reben — gelombang dihasilkan sistem bergetar; tenaga tanpa jirim",
+        "Aktiviti 5.3: slinki — gerakkan sisi ke sisi (melintang) dan depan-belakang (membujur); bandingkan arah gerakan reben",
+        "Aktiviti 5.8: pelembapan — bandul gula pasir (benang 120 cm) di atas kertas hitam; amplitud berkurang, f kekal",
+        "Aktiviti 5.9: resonans — kit tala bunyi P dan Q (frekuensi sama) serta bandul Barton (bandul C amplitud terbesar)",
+        "Aktiviti 5.7: tangki riak dan stroboskop — ukur λ (jarak dua jalur cerah), f dan laju v = fλ gelombang air",
+        "Aktiviti 5.11: pantulan — pemantul satah, stroboskop, pembaris; sudut tuju = sudut pantulan, λ tidak berubah",
+        "Aktiviti 5.12: pembiasan — perspeks dan dua kedalaman air; ukur sudut tuju/biasan dan λ di kedua-dua kawasan",
+        "Aktiviti 5.15–5.16: pembelauan — saiz celah vs λ; laser celah tunggal dan lubang jarum; bunyi 500 Hz di X dan Y",
+        "Aktiviti 5.19: interferens — dua penggetar sfera (air), dwicelah Young (cahaya), dua pembesar suara 1 000 Hz dengan O.S.K. (bunyi)",
+        "Aktiviti 5.20–5.21: lukis corak interferens (a = 4 dan 6 cm) dan kaji hubungan λ, a, x serta D"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Laju gelombang elektromagnet dalam vakum: c = 3.00 × 10⁸ m s⁻¹; laju lebih kecil dalam medium",
+        "Spektrum EM (λ menaik): sinar gama → sinar-X → ultraungu → cahaya nampak → inframerah → gelombang mikro → gelombang radio",
+        "Tertib frekuensi menaik: gelombang radio → mikro → inframerah → cahaya nampak → ultraungu → sinar-X → sinar gama",
+        "Cahaya nampak: panjang gelombang 400 nm hingga 750 nm",
+        "Julat spektrum: panjang gelombang 10⁻¹¹ m hingga 10⁴ m; frekuensi 10²⁰ Hz hingga 10⁴ Hz",
+        "Frekuensi tidak berubah semasa pantulan, pembiasan dan pembelauan",
+        "Pantulan: sudut tuju = sudut pantulan; hanya arah perambatan berubah",
+        "Resonans: frekuensi daya luar = frekuensi asli → amplitud maksimum",
+        "Tenaga yang dibawa oleh gelombang elektromagnet berkadar terus dengan frekuensinya",
+        "Sonar Contoh 1: 25 kHz, 1 500 m s⁻¹, sela 120 ms → kedalaman 90 m, λ = 0.06 m"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Amplitud — sesaran maksimum suatu zarah dari kedudukan keseimbangan",
+        "Tempoh — masa yang diambil oleh suatu zarah untuk membuat satu ayunan lengkap",
+        "Frekuensi — bilangan ayunan lengkap atau bilangan gelombang yang dihasilkan dalam satu saat",
+        "Panjang gelombang — jarak antara dua titik sefasa yang berturutan",
+        "Laju gelombang — jarak yang dilalui sesaat oleh profil gelombang",
+        "Pelembapan — pengurangan amplitud suatu sistem ayunan akibat kehilangan tenaga",
+        "Resonans — sistem ayunan dikenakan daya luar berfrekuensi sama dengan frekuensi aslinya",
+        "Superposisi — pertindihan dua gelombang di suatu titik",
+        "Pembiasan — pembengkokan sinar cahaya apabila alur cahaya merambat menerusi medium yang berketumpatan berlainan",
+        "Pembelauan — penyebaran gelombang apabila gelombang itu bergerak mengelilingi tepi suatu halangan atau melalui suatu bukaan",
+        "Garis normal — garis yang berserenjang dengan garis tangen pada titik sentuhan permukaan suatu bahan",
+        "Sudut tuju — sudut yang dibuat oleh sinar tuju dengan garis normal",
+        "Sudut biasan — sudut yang dibuat oleh sinar terbias dengan garis normal",
+        "Pinggir cerah — jalur cahaya yang dibentuk oleh fenomena interferens membina",
+        "Pinggir gelap — jalur dengan kecerahan minimum yang dibentuk oleh fenomena interferens memusnah",
+        "Muka gelombang — garis yang menyambungkan titik-titik sefasa dalam suatu gelombang"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Gelombang laut di pelabuhan: nyatakan fenomena di A (bertembung benteng), B (menghampiri pantai) dan C (laluan masuk); lukis muka gelombang selepas C.",
+        "Eksperimen dwicelah Young: a = 0.30 mm, D = 2.70 m dan x = 4.0 mm. Hitungkan panjang gelombang cahaya biru.",
+        "Spring slinki digetar pada frekuensi 5 Hz (amplitud 15 cm dan jarak 1.2 m pada rajah). Tentukan tempoh, panjang gelombang dan laju gelombang.",
+        "Wisel pengadil berfrekuensi 500 Hz menghasilkan bunyi berpanjang gelombang 0.67 m. Berapakah laju bunyi dalam udara?",
+        "Graf sesaran melawan masa ayunan bandul: nyatakan perubahan amplitud, fenomena yang berlaku, sebab utama dan cara bandul kekal berayun.",
+        "Gelombang air: laju 9.0 m s⁻¹ di kawasan dalam dan 4.0 m s⁻¹ di kawasan cetek (λ cetek = 2 m). Hitungkan panjang gelombang di kawasan air dalam.",
+        "Susunkan mengikut frekuensi menaik: sinaran inframerah, sinar-X, gelombang mikro, sinar gama dan gelombang radio.",
+        "Corak interferens cahaya: padankan warna biru 400 nm, hijau 550 nm dan merah 700 nm dengan corak A, B dan C; jelaskan jawapan anda."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Gelombang memindahkan tenaga tanpa memindahkan jirim medium",
+          "Melintang: getaran berserenjang perambatan (puncak, lembangan); membujur: selari (mampatan, renggangan)",
+          "v = fλ; f = 1/T; frekuensi kekal semasa pantulan, pembiasan dan pembelauan",
+          "Pelembapan: amplitud berkurang, frekuensi kekal; diatasi dengan daya luar berkala",
+          "Resonans: frekuensi daya luar = frekuensi asli → amplitud maksimum",
+          "Pantulan: sudut tuju = sudut pantulan; hanya arah perambatan berubah",
+          "Pembiasan: perubahan laju antara medium mengubah arah; frekuensi tidak berubah",
+          "Pembelauan: penyebaran pada celah; λ, f dan laju kekal, amplitud berkurang",
+          "Interferens sumber koheren: membina (2A) atau memusnah (0); nod dan antinod",
+          "λ = ax/D; gelombang EM tanpa medium, c = 3.00 × 10⁸ m s⁻¹ dalam vakum"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "f = 1/T (Hz, s); T = 1/f (s)",
+          "v = λ/T (m s⁻¹)",
+          "v = fλ (m s⁻¹); λ = v/f (m)",
+          "c = 3.00 × 10⁸ m s⁻¹; c = fλ (gelombang EM)",
+          "2d = vt → d = vt/2 (kedalaman laut, m)",
+          "v1/λ1 = v2/λ2 (pembiasan, f kekal)",
+          "x = λD/a (jarak antinod/nod bersebelahan)",
+          "λ = ax/D (panjang gelombang interferens)",
+          "Sesaran paduan = sesaran1 + sesaran2",
+          "Interferens membina: 2A; interferens memusnah: 0",
+          "Sudut pantulan r = sudut tuju i",
+          "Unit: f (Hz), T (s), λ (m), laju (m s⁻¹), amplitud (m)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 5.1–5.2: spring, tala bunyi, slinki-reben — gelombang daripada sistem bergetar; tenaga tanpa jirim",
+          "Aktiviti 5.8: bandul gula pasir + kertas hitam — amplitud berkurang, frekuensi kekal (pelembapan)",
+          "Aktiviti 5.9: kit tala bunyi P/Q dan bandul Barton — resonans pada frekuensi asli sama",
+          "Aktiviti 5.7/5.11/5.12: tangki riak — ukur λ, kaji pantulan (i = r) dan pembiasan (sudut, λ, v)",
+          "Aktiviti 5.15–5.16: pembelauan — saiz celah vs λ; laser celah tunggal; bunyi 500 Hz di X dan Y",
+          "Aktiviti 5.19–5.21: interferens air/cahaya/bunyi; dwicelah Young; kaji λ = ax/D"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "c = 3.00 × 10⁸ m s⁻¹ dalam vakum; laju lebih kecil dalam medium",
+          "Spektrum EM λ menaik: gama → X → ultraungu → nampak → inframerah → mikro → radio",
+          "Frekuensi menaik: radio → mikro → inframerah → nampak → ultraungu → X → gama",
+          "Cahaya nampak: 400 nm hingga 750 nm",
+          "Spektrum: λ 10⁻¹¹ m hingga 10⁴ m; f 10²⁰ Hz hingga 10⁴ Hz",
+          "Frekuensi kekal semasa pantulan, pembiasan dan pembelauan",
+          "Resonans: frekuensi luar = frekuensi asli → amplitud maksimum",
+          "Tenaga gelombang elektromagnet berkadar terus dengan frekuensi"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Amplitud — sesaran maksimum suatu zarah dari kedudukan keseimbangan",
+          "Frekuensi — bilangan ayunan lengkap atau gelombang yang dihasilkan dalam satu saat",
+          "Panjang gelombang — jarak antara dua titik sefasa yang berturutan",
+          "Pelembapan — pengurangan amplitud sistem ayunan akibat kehilangan tenaga",
+          "Superposisi — pertindihan dua gelombang di suatu titik",
+          "Pembiasan — pembengkokan sinar cahaya menerusi medium yang berketumpatan berlainan",
+          "Pembelauan — penyebaran gelombang melalui celah atau tepi suatu halangan",
+          "Garis normal — garis yang berserenjang dengan garis tangen pada permukaan suatu bahan",
+          "Sudut tuju — sudut yang dibuat oleh sinar tuju dengan garis normal",
+          "Pinggir cerah — jalur cahaya yang dibentuk oleh fenomena interferens membina",
+          "Pinggir gelap — jalur dengan kecerahan minimum yang dibentuk oleh interferens memusnah"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Gelombang laut di pelabuhan: nyatakan fenomena di A, B dan C; lukis muka gelombang selepas C.",
+          "Dwicelah Young: a = 0.30 mm, D = 2.70 m, x = 4.0 mm. Hitungkan panjang gelombang cahaya biru.",
+          "Spring slinki 5 Hz (amplitud 15 cm, jarak 1.2 m): tentukan tempoh, panjang gelombang dan laju.",
+          "Wisel 500 Hz, panjang gelombang 0.67 m. Berapakah laju bunyi dalam udara?",
+          "Graf sesaran-masa ayunan bandul: perubahan amplitud, fenomena, sebab dan cara kekal berayun.",
+          "Gelombang air: 9.0 m s⁻¹ (dalam), 4.0 m s⁻¹ (cetek), λ cetek 2 m — hitungkan λ kawasan dalam.",
+          "Susunkan mengikut frekuensi menaik: inframerah, sinar-X, gelombang mikro, sinar gama, gelombang radio.",
+          "Padankan warna biru 400 nm, hijau 550 nm, merah 700 nm dengan corak interferens A, B, C; jelaskan."
+        ]
+      }
+    ]
+  ]
+}

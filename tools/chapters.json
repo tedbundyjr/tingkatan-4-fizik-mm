@@ -1,0 +1,107 @@
+{
+  "source_pdf": "BT FIZIK T4.pdf",
+  "chapters": [
+    {
+      "chapter": 1,
+      "slug": "bab-01-pengukuran",
+      "title": "Pengukuran",
+      "theme": "Tema 1 Asas Fizik",
+      "pages": [
+        10,
+        30
+      ],
+      "sections": [
+        "1.1 Kuantiti Fizik",
+        "1.2 Penyiasatan Saintifik"
+      ]
+    },
+    {
+      "chapter": 2,
+      "slug": "bab-02-daya-dan-gerakan-i",
+      "title": "Daya dan Gerakan I",
+      "theme": "Tema 2 Mekanik Newton",
+      "pages": [
+        32,
+        83
+      ],
+      "sections": [
+        "2.1 Gerakan Linear",
+        "2.2 Graf Gerakan Linear",
+        "2.3 Gerakan Jatuh Bebas",
+        "2.4 Inersia",
+        "2.5 Momentum",
+        "2.6 Daya",
+        "2.7 Impuls dan Daya Impuls",
+        "2.8 Berat"
+      ]
+    },
+    {
+      "chapter": 3,
+      "slug": "bab-03-kegravitian",
+      "title": "Kegravitian",
+      "theme": "Tema 2 Mekanik Newton",
+      "pages": [
+        84,
+        124
+      ],
+      "sections": [
+        "3.1 Hukum Kegravitian Semesta Newton",
+        "3.2 Hukum Kepler",
+        "3.3 Satelit Buatan Manusia"
+      ]
+    },
+    {
+      "chapter": 4,
+      "slug": "bab-04-haba",
+      "title": "Haba",
+      "theme": "Tema 3 Haba",
+      "pages": [
+        126,
+        176
+      ],
+      "sections": [
+        "4.1 Keseimbangan Terma",
+        "4.2 Muatan Haba Tentu",
+        "4.3 Haba Pendam Tentu",
+        "4.4 Hukum Gas"
+      ]
+    },
+    {
+      "chapter": 5,
+      "slug": "bab-05-gelombang",
+      "title": "Gelombang",
+      "theme": "Tema 4 Gelombang, Cahaya dan Optik",
+      "pages": [
+        178,
+        237
+      ],
+      "sections": [
+        "5.1 Asas Gelombang",
+        "5.2 Pelembapan dan Resonans",
+        "5.3 Pantulan Gelombang",
+        "5.4 Pembiasan Gelombang",
+        "5.5 Pembelauan Gelombang",
+        "5.6 Interferens Gelombang",
+        "5.7 Gelombang Elektromagnet"
+      ]
+    },
+    {
+      "chapter": 6,
+      "slug": "bab-06-cahaya-dan-optik",
+      "title": "Cahaya dan Optik",
+      "theme": "Tema 4 Gelombang, Cahaya dan Optik",
+      "pages": [
+        238,
+        290
+      ],
+      "sections": [
+        "6.1 Pembiasan Cahaya",
+        "6.2 Pantulan Dalam Penuh",
+        "6.3 Pembentukan Imej oleh Kanta",
+        "6.4 Formula Kanta Nipis",
+        "6.5 Peralatan Optik",
+        "6.6 Pembentukan Imej oleh Cermin Sfera"
+      ]
+    }
+  ]
+}
