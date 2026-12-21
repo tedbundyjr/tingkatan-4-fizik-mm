@@ -2,6 +2,8 @@
 
 Mindmap study notes for the KSSM Fizik Tingkatan 4 textbook (Malaysia), covering Bab 1–6.
 
+**Release:** [v1.0](CHANGELOG.md) — initial public release.
+
 Each chapter folder contains:
 
 - **XMind map** (`.xmind`) — full topic tree: content sections and subtopics plus Inti Pati, Rumus & Unit, Eksperimen & Amali, Fakta Pantas, Glosari, and Soalan Ulang Kaji
