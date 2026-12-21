@@ -77,6 +77,10 @@ def main() -> None:
             f"- Printable (PDF, {n_pages} pages A4 landscape): "
             f"[{slug}-print.pdf](../{slug}/{slug}-print.pdf) · source: [{slug}-print.html](../{slug}/{slug}-print.html)"
         )
+        lines.append(
+            f"- Black & white print (PDF, {n_pages} pages A4 landscape): "
+            f"[{slug}-print-bw.pdf](../{slug}/{slug}-print-bw.pdf) · source: [{slug}-print-bw.html](../{slug}/{slug}-print-bw.html)"
+        )
         lines.append(f"- Sections: {secs}")
         lines.append(f"- Size: {n_nodes} topics")
         lines.append("")
